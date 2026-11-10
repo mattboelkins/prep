@@ -48,7 +48,7 @@
 		<sidebyside widths="47% 47%" margins="0% 0%" valign="middle">
 
 			<table xml:id="T-tandem-aquarium">
-				<title>Data for how the volume of water in the tank changes with time.</title>
+				<title>Data for the volume of water in the tank.</title>
 				<tabular>
 				    <row bottom="minor">
 				      <cell><m>t</m></cell>

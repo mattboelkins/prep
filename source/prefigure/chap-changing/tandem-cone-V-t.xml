@@ -1,9 +1,9 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-1,-1,6,6]">
     <group>
-      <grid id="grid" rx="(-1,1,6)" ry="(-1,1,6)" />
+      <grid id="grid" rx="(-1,1,6)" ry="(-1,1,6)" border="no"/>
       <axes id="axes" xlabel="t" ylabel="V" decorations="yes"
-	    hticks="(1,1,6)" vticks="(1,1,6)"/>
+	    hticks="(1,1,5)" vticks="(1,1,5)"/>
     </group>
 
     <repeat id="points" parameter="k=0..5">

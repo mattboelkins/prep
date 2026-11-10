@@ -11,7 +11,7 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet label="ws-act-tandem-conical-tank">
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude" label="ws-act-tandem-conical-tank">
   <activity xml:id="act-tandem-conical-tank">
     <introduction>
       <p>
@@ -28,41 +28,17 @@
       <hint/>
       <answer><p>Sketches should look something like the following image.</p>
         <image width="60%">
-                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-cone-ans">
-                    <diagram dimensions="(300,300)" margins="5">
-                    <coordinates bbox="(-2.5,-0.5,2.5,2.5)">
-                      <ellipse center="(0,2)" axes="(2,.3)" stroke="black"/>
-                      <line endpoints="((-2,2), (0,0))" stroke="black"/>
-                      <line endpoints="((2,2), (0,0))" stroke="black"/>
-                      <line endpoints="((2,2), (0,2))" stroke="gray" dash="4 4"/>
-                      <label anchor="(.85,2.14)"><m>2</m></label>
-                      <line endpoints="((2,2), (2,0))" stroke="gray" dash="4 4"/>
-                      <label anchor="(2.2,1)"><m>4</m></label>
-                      <polygon points="((-1,1),(1,1),(0,0))" closed="yes"
-                              fill="blue" fill-opacity=".5"/>
-                    </coordinates>
-                  </diagram>
-                </prefigure>
-            <description><p>An inverted cone with labeled radius <m>2</m> ft and depth <m>4</m> ft, with water partially filling the bottom of the tank.</p></description></image>
+          <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-cone-ans">
+            <xi:include href="../prefigure/chap-changing/tandem-cone-ans.xml"/>
+          </prefigure>
+          <description><p>An inverted cone with labeled radius <m>2</m> ft and depth <m>4</m> ft, with water partially filling the bottom of the tank.</p></description></image>
         </answer>
       <solution>
         <p>Answers will vary. A sketch should show an inverted cone with labeled radius <m>2</m> ft and depth <m>4</m> ft, with water partially filling the bottom of the tank.</p>
         <image width="60%">
-                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-cone-soln">
-                    <diagram dimensions="(300,300)" margins="5">
-                    <coordinates bbox="(-2.5,-0.5,2.5,2.5)">
-                      <ellipse center="(0,2)" axes="(2,.3)" stroke="black"/>
-                      <line endpoints="((-2,2), (0,0))" stroke="black"/>
-                      <line endpoints="((2,2), (0,0))" stroke="black"/>
-                      <line endpoints="((2,2), (0,2))" stroke="gray" dash="4 4"/>
-                      <label anchor="(.85,2.14)"><m>2</m></label>
-                      <line endpoints="((2,2), (2,0))" stroke="gray" dash="4 4"/>
-                      <label anchor="(2.2,1)"><m>4</m></label>
-                      <polygon points="((-1,1),(1,1),(0,0))" closed="yes"
-                              fill="blue" fill-opacity=".5"/>
-                    </coordinates>
-                  </diagram>
-                </prefigure>
+          <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-cone-soln">
+            <xi:include href="../prefigure/chap-changing/tandem-cone-ans.xml"/>
+          </prefigure>
               <description>
                 <p>
                   An inverted cone with labeled radius <m>2</m> ft and depth <m>4</m> ft, with water partially filling the bottom of the tank.
@@ -149,11 +125,7 @@
             </tabular>
             <image width="45%">
                 <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-volumegraph-blankaxes-1">
-                    <diagram dimensions="(300,300)" margins="5">
-                      <coordinates bbox="(-1,-1,6,6)">
-                        <grid-axes xlabel="t" ylabel="V" hticks="(1,1,5)" vticks="(1,1,5)" decorations="no" spacings="((-1,0.5,6),(-1,1/2,6))"/>
-                      </coordinates>
-                    </diagram>
+                  <xi:include href="../prefigure/chap-changing/tandem-V-t-blank-axes.xml"/>
                 </prefigure>
             <description><p>Blank axes for making a graph of volume versus time.</p></description></image>
             <!-- <image width="45%" source="images/tandem-V-t-blank-axes"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image> -->
@@ -222,13 +194,7 @@
             </tabular>
             <image width="45%">
                 <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-volumegraph-ans">
-                    <diagram dimensions="(300,300)" margins="5">
-                      <definition>f(x)=0.75*x</definition>
-                      <coordinates bbox="(-1,-1,6,6)">
-                        <grid-axes xlabel="t" ylabel="V" hlabels="(1,1,5)" vlabels="(1,1,5)" spacings="((-1,0.5,6),(-1,1/2,6))"/>
-                        <graph at="graph" function="f"/>
-                      </coordinates>
-                    </diagram>
+                    <xi:include href="../prefigure/chap-changing/tandem-V-t-conical-ans.xml"/>
                 </prefigure>
               <description>
                 <p>
@@ -301,13 +267,7 @@
             </tabular>
             <image width="45%">
                 <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-volumegraph-soln">
-                    <diagram dimensions="(300,300)" margins="5">
-                      <definition>f(x)=0.75*x</definition>
-                      <coordinates bbox="(-1,-1,6,6)">
-                        <grid-axes xlabel="t" ylabel="V" hlabels="(1,1,5)" vlabels="(1,1,5)" spacings="((-1,0.5,6),(-1,1/2,6))"/>
-                        <graph at="graph" function="f"/>
-                      </coordinates>
-                    </diagram>
+                    <xi:include href="../prefigure/chap-changing/tandem-V-t-conical-ans.xml"/>
                 </prefigure>
               <description>
                 <p>
@@ -326,11 +286,7 @@
         <sidebyside width="50%">
           <image width="45%">
                 <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-heightgraph-blankaxes-1">
-                    <diagram dimensions="(300,300)" margins="5">
-                      <coordinates bbox="(-1,-1,6,6)">
-                        <grid-axes xlabel="t" ylabel="h" hticks="(1,1,5)" vticks="(1,1,5)" decorations="no" spacings="((-1,0.5,6),(-1,1/2,6))"/>
-                      </coordinates>
-                    </diagram>
+                  <xi:include href="../prefigure/chap-changing/tandem-h-t-blank-axes.xml"/>
                 </prefigure>
             <description>
               <p>
@@ -340,11 +296,7 @@
           </image>
           <image width="45%">
                 <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-heightgraph-blankaxes-2">
-                    <diagram dimensions="(300,300)" margins="5">
-                      <coordinates bbox="(-1,-1,6,6)">
-                        <grid-axes xlabel="t" ylabel="h" hticks="(1,1,5)" vticks="(1,1,5)" decorations="no" spacings="((-1,0.5,6),(-1,1/2,6))"/>
-                      </coordinates>
-                    </diagram>
+                  <xi:include href="../prefigure/chap-changing/tandem-h-t-blank-axes.xml"/>
                 </prefigure>
             <description>
               <p>

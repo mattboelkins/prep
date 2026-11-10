@@ -1,0 +1,13 @@
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <coordinates bbox="(-2.5,-0.5,2.5,2.5)">
+    <ellipse center="(0,2)" axes="(2,.3)" stroke="black"/>
+    <line endpoints="((-2,2), (0,0))" stroke="black"/>
+    <line endpoints="((2,2), (0,0))" stroke="black"/>
+    <line endpoints="((2,2), (0,2))" stroke="gray" dash="4 4"/>
+    <label anchor="(.85,2.14)"><m>2</m></label>
+    <line endpoints="((2,2), (2,0))" stroke="gray" dash="4 4"/>
+    <label anchor="(2.2,1)"><m>4</m></label>
+    <polygon points="((-1,1),(1,1),(0,0))" closed="yes" fill="blue" fill-opacity=".5"/>
+  </coordinates>
+</diagram>
+

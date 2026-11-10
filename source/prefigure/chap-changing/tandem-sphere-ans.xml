@@ -1,0 +1,14 @@
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <definition> f(x)=113.097-1.2*x </definition>
+  <coordinates bbox="[-20,-20,120,120]">
+    <group>
+      <grid id="grid" spacings="(-20,20,120),(-20,20,120)" border="no" />
+      <axes id="axes" xlabel="t" ylabel="V" decorations="no"
+	    hticks="(20,20,100)" vticks="(20,20,100)"
+	    hlabels="(40,40,80)" vlabels="(40,40,80)"
+	    />
+    </group>
+    <graph function="f" domain="[0,94.25]"/>
+  </coordinates>
+
+</diagram>
