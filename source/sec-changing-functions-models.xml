@@ -129,7 +129,7 @@
 				<!-- <image source="images/functions-Dolbears-Law" width="50%"> -->
 				<image>
 					<prefigure xmlns="https://prefigure.org" label="prefigure-changing-function-Dolbears-Law">
-							<xi:include href="prefigure/chap-changing/function-Dolbears-Law.xml"/>
+						<xi:include href="prefigure/chap-changing/function-Dolbears-Law.xml"/>
 					</prefigure> 
 					<description>
 						<p>
@@ -260,22 +260,7 @@
 					<!-- <image source="images/functions-quadratic-example-data" width="50%"> -->
 					<image>
 						<prefigure xmlns="https://prefigure.org" label="prefigure-changing-quadratic-example-data">
-							<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
-								<coordinates bbox="[-3,-10,5,70]">
-									<group>
-									<grid id="grid" spacings="(-3,1,7),(-10,10,70)"/>
-									<axes id="axes" xlabel="x" ylabel="y" decorations="no"
-										hlabels="(-2,2,4)" vlabels="(20,20,80)"/>
-									</group>
-									<definition>f(x)=-16*x**2 + 32*x + 48</definition>
-									<graph function="f" domain="(-3,7)"/>
-									<point p="(-1,f(-1))" />
-									<point p="(0,f(0))" />
-									<point p="(1,f(1))" alignment="ne" clear-background="yes"><m>(1,64)</m></point>
-									<point p="(2,f(2))" />
-									<point p="(3,f(3))" />
-								</coordinates>
-							</diagram>
+							<xi:include href="prefigure/chap-changing/function-quadratic-abstract.xml"/>
 						</prefigure>
 						<description>
 							<p>A plot of the function <m>y = f(x)</m> on the interval <m>[-2,4]</m> along with the points <m>(-1,f(-1))</m>, <m>(0,f(0))</m>, <m>\ldots</m>, <m>(3,f(3))</m>.</p>
@@ -323,27 +308,7 @@
 					<!-- <image source="images/functions-quadratic-model-data" width="50%"> -->
 					<image>
 						<prefigure xmlns="https://prefigure.org" label="prefigure-changing-functions-quadratic-model-data">
-							<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
-								<coordinates bbox="[-3,-10,5,70]">
-									<group>
-									<grid id="grid" spacings="(-3,1,7),(-10,10,70)"/>
-									<axes id="axes" xlabel="t" ylabel="h" decorations="no"
-										hlabels="(-2,2,4)" vlabels="(20,20,80)"/>
-									</group>
-
-									<definition>f(x)=-16*x**2 + 32*x + 48</definition>
-									<graph function="f" domain="(0,3)"/>
-									<point p="(0,f(0))" />
-									<point p="(1,f(1))" alignment="ne" clear-background="yes"><m>(1,64)</m></point>
-									<point p="(2,f(2))" />
-									<point p="(3,f(3))" />
-									<label anchor="(2.5,37)" alignment="e" clear-background="yes"> 
-									  <m>h = g(t)</m>
-									</label>
-
-								</coordinates>
-
-							</diagram>
+							<xi:include href="prefigure/chap-changing/function-quadratic-model.xml"/>
 						</prefigure>	
 						<description>
 							<p>Graph of the model <m>h = g(t)</m> on the domain <m>[0,3]</m> along with the points <m>(0,g(0)</m>, <m>(1,g(1))</m>, <m>(2,g(2))</m>, and <m>(3,g(3))</m>.</p>

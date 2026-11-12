@@ -1,0 +1,29 @@
+<diagram xmlns="https://prefigure.org" width="250" height="321" margins="5">
+  <coordinates bbox="[-2,-2,12,16]">
+    <group>
+      <grid id="grid" spacings="(-2,2,12),(-2,2,16)" border="no"/>
+      <axes id="axes" xlabel="t" ylabel="s"
+        hlabels="(2,4,10)" vlabels="(2,4,14)"
+        hticks="(2,2,10)" vticks="(2,2,14)"/> 
+    </group>
+
+    <definition>f1(x)=2*sin(0.5*pi*(x-1)) + 2</definition>
+    <definition>f2(x)=4</definition>
+    <definition>f3(x)=-2*sin(0.5*pi*(x-2)) + 6</definition>
+    <definition>f4(x)=8</definition>
+    <definition>f5(x)=-2*sin(0.5*pi*(x-2)) + 10</definition>
+    <definition>f6(x)=12</definition>
+    <definition>f7(x)=-2*sin(0.5*pi*(x-1)) + 14 </definition>
+
+    <graph function="f1" domain="(0,2)" />
+    <graph function="f2" domain="(2,3)" />
+    <graph function="f3" domain="(3,5)" />
+    <graph function="f4" domain="(5,7)" />
+    <graph function="f5" domain="(7,9)" />
+    <graph function="f6" domain="(9,10)" />
+    <graph function="f7" domain="(10,12)" />
+
+    <point p="(4,6)" alignment="se"><m>(4,6)</m></point>
+  </coordinates>
+</diagram>
+

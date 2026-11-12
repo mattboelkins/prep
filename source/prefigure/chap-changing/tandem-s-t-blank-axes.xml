@@ -1,0 +1,10 @@
+<diagram xmlns="https://prefigure.org" width="250" height="321" margins="5">
+  <coordinates bbox="[-2,-2,12,16]">
+  <group>
+    <grid id="grid" spacings="(-2,2,12),(-2,2,16)" border="no"/>
+    <axes id="axes" xlabel="t" ylabel="s" decorations="no"
+    hticks="(2,2,10)" vticks="(2,2,14)"/>
+  </group>
+  </coordinates>
+</diagram>
+

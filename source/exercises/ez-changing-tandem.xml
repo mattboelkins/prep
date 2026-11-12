@@ -60,31 +60,15 @@
               <!-- <image source="images/tandem-V-t-blank-axes"></image> -->
 
               <image>
-                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-V-t-blank-axes">
-                  <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
-                    <coordinates bbox="[-1,-1,6,6]">
-                      <group>
-                        <grid rx="(-1,0.5,6)" ry="(-1,0.5,6)" />
-                        <axes xlabel="t" ylabel="V" decorations="no"
-                        hticks="(1,1,5)" vticks="(1,1,5)" />
-                      </group>
-                    </coordinates>
-                  </diagram>
+                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-V-t-blank-axes-a">
+                  <xi:include href="../prefigure/chap-changing/tandem-V-t-blank-axes.xml"/>
                 </prefigure>
                 <description><p>Blank axes for plotting <m>V</m> versus <m>t</m>.</p></description>
               </image>
               <!-- <image source="images/tandem-h-t-blank-axes"></image> -->
                <image>
-                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-h-t-blank-axes">
-                  <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
-                    <coordinates bbox="[-1,-1,6,6]">
-                      <group>
-                        <grid rx="(-1,0.5,6)" ry="(-1,0.5,6)" />
-                        <axes xlabel="t" ylabel="h" decorations="no"
-                        hticks="(1,1,5)" vticks="(1,1,5)" />
-                      </group>
-                    </coordinates>
-                  </diagram>
+                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-h-t-blank-axes-a">
+                  <xi:include href="../prefigure/chap-changing/tandem-h-t-blank-axes.xml"/>
                 </prefigure>
                 <description><p>Blank axes for plotting <m>h</m> versus <m>t</m>.</p></description>
               </image>
@@ -140,30 +124,14 @@
 
               <image>
                 <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-V-t-blank-axes-2">
-                  <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
-                    <coordinates bbox="[-1,-1,6,6]">
-                      <group>
-                        <grid rx="(-1,0.5,6)" ry="(-1,0.5,6)" />
-                        <axes xlabel="t" ylabel="V" decorations="no"
-                        hticks="(1,1,5)" vticks="(1,1,5)" />
-                      </group>
-                    </coordinates>
-                  </diagram>
+                  <xi:include href="../prefigure/chap-changing/tandem-V-t-blank-axes.xml"/>
                 </prefigure>
                 <description><p>Blank axes for plotting <m>V</m> versus <m>t</m>.</p></description>
               </image>
               <!-- <image source="images/tandem-h-t-blank-axes"></image> -->
                <image>
                 <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-h-t-blank-axes-2">
-                  <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
-                    <coordinates bbox="[-1,-1,6,6]">
-                      <group>
-                        <grid rx="(-1,0.5,6)" ry="(-1,0.5,6)" />
-                        <axes xlabel="t" ylabel="h" decorations="no"
-                        hticks="(1,1,5)" vticks="(1,1,5)" />
-                      </group>
-                    </coordinates>
-                  </diagram>
+                  <xi:include href="../prefigure/chap-changing/tandem-h-t-blank-axes.xml"/>
                 </prefigure>
                 <description><p>Blank axes for plotting <m>h</m> versus <m>t</m>.</p></description>
               </image>
@@ -229,34 +197,7 @@
                  <!--  <image source="images/tandem-ez-position-time"></image> -->
                   <image>
                     <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-ez-position-time">
-                      <diagram xmlns="https://prefigure.org" width="250" height="321" margins="5">
-                        <coordinates bbox="[-2,-2,12,16]">
-                          <group>
-                            <grid id="grid" spacings="(-2,2,12),(-2,2,16)"/>
-                            <axes id="axes" xlabel="t" ylabel="s"
-                            hlabels="(2,4,10)" vlabels="(2,4,14)"
-                            hticks="(2,2,10)" vticks="(2,2,14)"/>
-                          </group>
-
-                          <definition>f1(x)=2*sin(0.5*pi*(x-1)) + 2</definition>
-                          <definition>f2(x)=4</definition>
-                          <definition>f3(x)=-2*sin(0.5*pi*(x-2)) + 6</definition>
-                          <definition>f4(x)=8</definition>
-                          <definition>f5(x)=-2*sin(0.5*pi*(x-2)) + 10</definition>
-                          <definition>f6(x)=12</definition>
-                          <definition>f7(x)=-2*sin(0.5*pi*(x-1)) + 14 </definition>
-
-                          <graph function="f1" domain="(0,2)" />
-                          <graph function="f2" domain="(2,3)" />
-                          <graph function="f3" domain="(3,5)" />
-                          <graph function="f4" domain="(5,7)" />
-                          <graph function="f5" domain="(7,9)" />
-                          <graph function="f6" domain="(9,10)" />
-                          <graph function="f7" domain="(10,12)" />
-
-                          <point p="(4,6)" alignment="se"><m>(4,6)</m></point>
-                        </coordinates>
-                      </diagram>
+                      <xi:include href="../prefigure/chap-changing/tandem-s-t-position.xml"/>
                     </prefigure>
                     <description>
                       <p>The graph shows the car's position <m>s</m> at time <m>t</m>, as described at the start of this exercise.  The graph shows portions of time where the position increases, and portions where the position stays constant.</p>
@@ -266,17 +207,7 @@
                   <!-- <image source="images/tandem-ez-position-time-blank-axes"></image> -->
                   <image>
                     <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-ez-position-time-blank-axes">
-                      <diagram xmlns="https://prefigure.org" width="250" height="321" margins="5">
-                        <coordinates bbox="[-2,-2,12,16]">
-                          <group>
-                            <grid id="grid" spacings="(-2,2,12),(-2,2,16)"/>
-                            <axes id="axes" xlabel="t" ylabel="s" decorations="no"
-                            hticks="(2,2,10)" vticks="(2,2,14)"/>
-                          </group>
-
-                        </coordinates>
-
-                      </diagram>
+                      <xi:include href="../prefigure/chap-changing/tandem-s-t-blank-axes.xml"/>
                     </prefigure>
                     <description><p>Blank axes for plotting the car's position (as described in part (d)), <m>s</m>, as a function of time, <m>t</m>.</p>
                     </description>
@@ -291,11 +222,23 @@
     </statement>
     <answer>
       <p>
-        Exercise Answer
+        ANSWER NEEDED
       </p>
     </answer>
     <solution>
-      <p><ol marker="a."><li><p>Describe the car based on the graph: on intervals where <m>s</m> is increasing, the car moves forward; where <m>s</m> is flat, the car is stopped; where <m>s</m> decreases, the car is in reverse. The slope (steepness) indicates speed.</p></li><li><p>From the graph, <m>s(2)</m> and <m>s(10)</m> can be read. The distance traveled between <m>t = 2</m> and <m>t = 10</m> is <m>|s(10) - s(2)|</m> thousand feet.</p></li><li><p>If the position graph is always non-decreasing (never moves backward), the car never goes in reverse. A graph that decreases (negative slope) over some interval would indicate reverse motion.</p></li><li><p>For the described motion: <m>t = 0</m>: <m>s = 0</m>. At <m>t = 5</m>: <m>s = 1000 \times 5 = 5000</m> ft (i.e., <m>5</m> thousand ft). From <m>t = 5</m> to <m>t = 7</m>: car is stopped, so <m>s = 5</m>. At <m>t = 7</m>: U-turn, moving at <m>-800</m> ft/min. At <m>t = 12</m>: <m>s = 5000 - 800 \times 5 = 5000 - 4000 = 1000</m> ft (i.e., <m>1</m> thousand ft). Plot a line of slope <m>1</m> from <m>(0,0)</m> to <m>(5,5)</m>, horizontal from <m>(5,5)</m> to <m>(7,5)</m>, and a line of slope <m>-0.8</m> from <m>(7,5)</m> to <m>(12,1)</m>.</p></li></ol></p>
+      <p>
+        <ol marker="a.">
+          <li>
+            <p>Describe the car based on the graph: on intervals where <m>s</m> is increasing, the car moves forward; where <m>s</m> is flat, the car is stopped; where <m>s</m> decreases, the car is in reverse. The slope (steepness) indicates speed.</p></li><li><p>From the graph, <m>s(2)</m> and <m>s(10)</m> can be read. The distance traveled between <m>t = 2</m> and <m>t = 10</m> is <m>|s(10) - s(2)|</m> thousand feet.</p>
+          </li>
+          <li>
+            <p>If the position graph is always non-decreasing (never moves backward), the car never goes in reverse. A graph that decreases (negative slope) over some interval would indicate reverse motion.</p>
+          </li>
+          <li>
+            <p>For the described motion: <m>t = 0</m>: <m>s = 0</m>. At <m>t = 5</m>: <m>s = 1000 \times 5 = 5000</m> ft (i.e., <m>5</m> thousand ft). From <m>t = 5</m> to <m>t = 7</m>: car is stopped, so <m>s = 5</m>. At <m>t = 7</m>: U-turn, moving at <m>-800</m> ft/min. At <m>t = 12</m>: <m>s = 5000 - 800 \times 5 = 5000 - 4000 = 1000</m> ft (i.e., <m>1</m> thousand ft). Plot a line of slope <m>1</m> from <m>(0,0)</m> to <m>(5,5)</m>, horizontal from <m>(5,5)</m> to <m>(7,5)</m>, and a line of slope <m>-0.8</m> from <m>(7,5)</m> to <m>(12,1)</m>.</p>
+          </li>
+        </ol>
+      </p>
     </solution>
   </exercise>
 

@@ -1,0 +1,19 @@
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+	<coordinates bbox="[-3,-10,5,70]">
+		<group>
+			<grid id="grid" spacings="(-3,1,7),(-10,10,70)" border="no"/>
+			<axes id="axes" xlabel="t" ylabel="h" decorations="no"
+      	hlabels="(-2,2,4)" vlabels="(20,20,80)"/>
+  	</group>
+  	<definition>f(x)=-16*x**2 + 32*x + 48</definition>
+  	<graph function="f" domain="(0,3)"/>
+		<point p="(0,f(0))" />
+		<point p="(1,f(1))" alignment="ne" clear-background="yes"><m>(1,64)</m></point>
+		<point p="(2,f(2))" />
+		<point p="(3,f(3))" />
+    <label anchor="(2.5,37)" alignment="e" clear-background="yes"> 
+		  <m>h = g(t)</m>
+		</label>
+	</coordinates>
+</diagram>
+
