@@ -1,8 +1,8 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
-  <coordinates bbox="[-1,-1,9,9]">
+  <coordinates bbox="[-1,-1,10,10]">
     <group>
-      <grid id="grid" rx="(-1,1,9)" ry="(-1,1,9)"/>
-      <axes id="axes" hlabels="(-2,2,8)" vlabels="(-2,2,8)"
+      <grid id="grid" spacings="(-1,1,10), (-1,1,10)" border="no"/>
+      <axes id="axes" hlabels="(-2,2,8)" vlabels="(-2,2,8)" xlabel="t"
 	    ylabel="v"/>
     </group>
 
@@ -11,8 +11,6 @@
 
     <label p="(3,6)" alignment="center"
 	   clear-background="yes"><m>v=f(t)</m></label>
-    <label p="(9,0)" alignment="nw" offset="(-12,7)"
-	   clear-background="yes"><m>t</m></label>
 
   </coordinates>
 
