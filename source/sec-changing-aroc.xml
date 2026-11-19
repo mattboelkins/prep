@@ -71,16 +71,27 @@
 		<sidebyside width="50%">
 			<figure xml:id="F-aroc-s-t-ex-1">
 				<caption>The average rate of change of <m>s</m> on <m>[1.5,2.5]</m> for the function in <xref ref="PA-changing-aroc">Preview Activity</xref>.</caption>
-				<image source="images/aroc-s-t-ex-1">
+				<!-- <image source="images/aroc-s-t-ex-1"> -->
+				<image>
+					<prefigure xmlns="https://prefigure.org" label="prefigure-aroc-s-t-ex-1">
+						<xi:include href="prefigure/chap-changing/aroc-s-t-ex-1.xml"/>
+					</prefigure>
 					<description>
-						<p>The average rate of change of <m>s</m> on <m>[1.5,2.5]</m> for the function in <xref ref="PA-changing-aroc">Preview Activity</xref>.</p>
+						<p>A plot of the function <m>s(t) = 64 - 16(t-1)^2</m> on <m>[1.5,2.5]</m> along with the points <m>(1.5,60)</m> and <m>(2.5,28)</m> and the line that passes through those two points.</p>
 					</description>
 				</image>
 			</figure>
 			<figure xml:id="F-aroc-f-x-defn">
 				<caption>The average rate of change of an abstract function <m>f</m> on the interval <m>[a,b]</m>.</caption>
-				<image source="images/aroc-f-x-defn"><description><p>The average rate of change of an abstract function <m>f</m> on the interval <m>[a,b]</m>.</p>
-				</description></image>
+				<!-- <image source="images/aroc-f-x-defn"> -->
+				<image>
+					<prefigure xmlns="https://prefigure.org" label="prefigure-aroc-f-x-defn">
+						<xi:include href="prefigure/chap-changing/aroc-f-x-defn.xml"/>
+					</prefigure>
+					<description>
+						<p>A plot of an abstract function <m>y = f(x)</m> on an interval <m>[a,b]</m> that lies within the first quadrant.  In addition, the points <m>(a,f(a))</m> and <m>(b,f(b))</m> and the line that passes through those two points.</p>
+					</description>
+				</image>
 			</figure>
 		</sidebyside>
 
