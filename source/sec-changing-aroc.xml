@@ -71,8 +71,11 @@
 		<sidebyside width="50%">
 			<figure xml:id="F-aroc-s-t-ex-1">
 				<caption>The average rate of change of <m>s</m> on <m>[1.5,2.5]</m> for the function in <xref ref="PA-changing-aroc">Preview Activity</xref>.</caption>
-				<image source="images/aroc-s-t-ex-1"><description><p>The average rate of change of <m>s</m> on <m>[1.5,2.5]</m> for the function in <xref ref="PA-changing-aroc">Preview Activity</xref>.</p>
-				</description></image>
+				<image source="images/aroc-s-t-ex-1">
+					<description>
+						<p>The average rate of change of <m>s</m> on <m>[1.5,2.5]</m> for the function in <xref ref="PA-changing-aroc">Preview Activity</xref>.</p>
+					</description>
+				</image>
 			</figure>
 			<figure xml:id="F-aroc-f-x-defn">
 				<caption>The average rate of change of an abstract function <m>f</m> on the interval <m>[a,b]</m>.</caption>

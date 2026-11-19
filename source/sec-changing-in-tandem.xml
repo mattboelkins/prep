@@ -91,7 +91,7 @@
 					</prefigure>
 					<description>
 						<p>
-							A plot of of the data in <xref ref="T-tandem-aquarium">Table</xref>.
+							A plot of the data in <xref ref="T-tandem-aquarium">Table</xref>.
 						</p>
 					</description>
 				</image>
@@ -127,7 +127,13 @@
 		<sidebyside width="50%">
 			<figure xml:id="F-tandem-empty-conical-tank">
 				<caption>The empty conical tank.</caption>
-				<image source="images/tandem-empty-conical-tank" width="50%"> </image> 
+				<image source="images/tandem-empty-conical-tank" width="50%"> 
+					<description>
+						<p>
+							This image shows the empty conical tank with top radius <m>2</m> and height <m>4</m>.
+						</p>
+					</description>
+				</image> 
 			</figure>
 			<figure xml:id="F-tandem-filled-conical-tank">
 				<caption>The conical tank, partially filled.</caption>
