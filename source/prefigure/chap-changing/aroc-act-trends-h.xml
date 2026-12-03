@@ -1,20 +1,15 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-1,-1,5,5]">
     <group>
-      <grid id="grid" rx="(-1,0.5,5)" ry="(-1,0.5,5)"/>
+      <grid id="grid" rx="(-1,0.5,5)" ry="(-1,0.5,5)" border="no"/>
       <axes id="axes" xlabel="t" ylabel="y"/>
     </group>
-
     <definition>h(t)=3-2*(0.5)^t</definition>
-
     <graph function="h" />
-
-    <label p="(1,4)" alignment="ne" clear-background="yes">
+    <label p="(1,3)" alignment="ne" clear-background="yes">
       <m>h(t)=3-2(0.5)^t</m>
     </label>
-
-
   </coordinates>
-
 </diagram>
+
 

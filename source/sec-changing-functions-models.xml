@@ -133,7 +133,7 @@
 					</prefigure> 
 					<description>
 						<p>
-							Graph of data from the function <m>T = D(N) = 40 + 0.25N</m> and the underlying curve.
+							A plot of the line segment that connects <m>(40,50)</m> and <m>(180,85)</m> along with the other three points on the line from the data in <xref ref="T-functions-Dolbear-data">Table</xref>.
 						</p>
 					</description>
 				</image>

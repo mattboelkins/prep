@@ -10,7 +10,7 @@
 
     <graph function="f" domain="(0,3)" />
     <line p1="(1.5,f(1.5))" p2="(2.5,f(2.5))" infinite="yes"
-	  cliptobbox="yes" stroke="green" thickness="2"/>
+	  cliptobbox="yes" stroke="red" thickness="2"/>
     <point p="(1.5,f(1.5))" clear-background="yes"><m>(1.5,60)</m></point>
     <point p="(2.5,f(2.5))" clear-background="yes"><m>(2.5,28)</m></point>
 

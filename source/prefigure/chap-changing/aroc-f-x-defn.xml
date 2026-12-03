@@ -7,7 +7,7 @@
 
     <group id="graph-secant">
       <graph id="graph" function="f" />
-      <line id="secant" p1="(a,f(a))" p2="(b,f(b))" stroke="green"
+      <line id="secant" p1="(a,f(a))" p2="(b,f(b))" stroke="red"
 	    thickness="2" infinite="yes"/>
       <point id="point-a" p="(a,f(a))" alignment="se" offset="(7,2)">
 	      <m>(a,f(a))</m>

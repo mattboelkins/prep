@@ -71,7 +71,7 @@
 		<sidebyside width="50%">
 			<figure xml:id="F-aroc-s-t-ex-1">
 				<caption>The average rate of change of <m>s</m> on <m>[1.5,2.5]</m> for the function in <xref ref="PA-changing-aroc">Preview Activity</xref>.</caption>
-				<!-- <image source="images/aroc-s-t-ex-1"> -->
+				<!-- <image source="images/aroc-s-t-ex-1"> --> 
 				<image>
 					<prefigure xmlns="https://prefigure.org" label="prefigure-aroc-s-t-ex-1">
 						<xi:include href="prefigure/chap-changing/aroc-s-t-ex-1.xml"/>
