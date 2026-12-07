@@ -1,7 +1,7 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-5,-5,5,5]">
     <group>
-      <grid id="grid" />
+      <grid id="grid" border="no" />
       <axes id="axes" xlabel="x" ylabel="y" />
     </group>
 
@@ -9,7 +9,7 @@
 
     <graph function="f" />
 
-    <label p="(3,3)" alignment="center" clear-background="yes">
+    <label p="(3,2.4)" alignment="center" clear-background="yes">
       <m>y=h(x)</m>
     </label>
   </coordinates>

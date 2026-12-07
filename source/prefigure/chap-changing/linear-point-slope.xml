@@ -6,10 +6,10 @@
 
     <definition>a=5/3</definition>
     <definition>b=4</definition>
-    <definition>f(x)=3-2/3*(x-4/3)</definition>
+    <definition>f(x)=3.5-2/3*(x-4/3)</definition>
 
     <polygon points="((a,f(a)), (a,f(b)), (b,f(b)))"
-	     stroke="black" thickness="2"/>
+	     stroke="lightgrey" thickness="3"/>
 
     <graph function="f" />
 
@@ -24,7 +24,7 @@
 	   clear-background="yes">
       <m>x-x_0</m>
     </label>
-    <label p="(1,4.0)" alignment="east"
+    <label p="(0.5,4.4)" alignment="east"
 	   clear-background="yes">
       <m>y=y_0+m(x-x_0)</m>
     </label>

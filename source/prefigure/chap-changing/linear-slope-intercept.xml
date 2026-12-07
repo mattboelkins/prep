@@ -4,29 +4,29 @@
       <axes id="axes" xlabel="x" ylabel="y" decorations="no" />
     </group>
 
-    <definition>a=5/3</definition>
+    <definition>a=0</definition>
     <definition>b=4</definition>
-    <definition>f(x)=3-2/3*(x-4/3)</definition>
+    <definition>f(x)=1 + 2/3*x</definition>
 
-    <polygon points="((a,f(a)), (a,f(b)), (b,f(b)))"
-	     stroke="black" thickness="2"/>
+    <polygon points="((a,f(a)), (b,f(a)), (b,f(b)))"
+	     stroke="lightgrey" thickness="3"/>
 
     <graph function="f" />
 
-    <point p="(a,f(a))"><m>(x_0,y_0)</m></point>
-    <point p="(b,f(b))"><m>(x,y)</m></point>
+    <point p="(a,f(a))" alignment="se"><m>(0,y_0)</m></point>
+    <point p="(b,f(b))" alignment="se"><m>(x,y)</m></point>
 
-    <label p="(a,(f(a)+f(b))/2)" alignment="west" offset="(-7,0)"
+    <label p="(b,(f(a)+f(b))/2)" alignment="west" offset="(-7,-6)"
 	   clear-background="yes">
       <m>y-y_0</m>
     </label>
-    <label p="((a+b)/2,f(b))" alignment="south" offset="(0,-8)"
+    <label p="((a+b)/2,f(a))" alignment="north" offset="(0,4)"
 	   clear-background="yes">
-      <m>x-x_0</m>
+      <m>x</m>
     </label>
-    <label p="(1,4.0)" alignment="east"
+    <label p="(1.5,4.0)" alignment="east"
 	   clear-background="yes">
-      <m>y=y_0+m(x-x_0)</m>
+      <m>y=y_0+mx</m>
     </label>
 
   </coordinates>

@@ -146,13 +146,27 @@
 	<sidebyside width="50%">
 		<figure xml:id="F-linear-point-slope">
 			<caption>The point-slope form of a line's equation.</caption>
-			<image source="images/linear-point-slope" width="50%"><description><p>The point-slope form of a line's equation.</p>
-			</description></image>
+			<!-- <image source="images/linear-point-slope" width="50%"> -->
+			<image width="50%">
+				<prefigure xmlns="https://prefigure.org" label="prefigure-linear-point-slope">
+					<xi:include href="prefigure/chap-changing/linear-point-slope.xml"/>
+				</prefigure>
+				<description>
+					<p>A line with negative slope that passes through the points <m>(x_0,y_0)</m> and <m>(x,y)</m> in the first quadrant, with <m>x_0 \lt x</m>.  The right triangle with legs of length <m>(x-x_0)</m> and <m>(y - y_0)</m> is also shown to identify the changes in <m>x</m> and <m>y</m> that correspond to the hypotenuse of the triangle that connects the two given points.  The equation of the line is <m>y = y_0 + m(x-x_0)</m>.</p>
+				</description>
+			</image>
 		</figure>
 		<figure xml:id="F-linear-slope-intercept">
 			<caption>The slope-intercept form of a line's equation.</caption>
-			<image source="images/linear-slope-intercept" width="50%"><description><p>The slope-intercept form of a line's equation.</p>
-			</description></image>
+			<!-- <image source="images/linear-slope-intercept" width="50%"> -->
+			<image width="50%">
+				<prefigure xmlns="https://prefigure.org" label="prefigure-linear-slope-intercept">
+					<xi:include href="prefigure/chap-changing/linear-slope-intercept.xml"/>
+				</prefigure>
+				<description>
+					<p>A line with positive slope that passes through the points <m>(0,y_0)</m> and <m>(x,y)</m> in the first quadrant, with <m>0 \lt x</m>.  The right triangle with legs of length <m>x</m> and <m>(y - y_0)</m> is also shown to identify the changes in <m>x</m> and <m>y</m> that correspond to the hypotenuse of the triangle that connects the two given points.  The equation of the line is <m>y = y_0 + mx</m>.</p>
+				</description>
+			</image>
 		</figure>
 	</sidebyside>
 
@@ -172,7 +186,7 @@
 	</assemblage>
 
 	<p>
-		Slope-intercept form follows from point-slope form from the fact that replacing <m>x_0</m> with <m>0</m> gives us <m>y = y_0 + m(x-0) = y_0 + mx</m>.  In many textbooks, the slope-intercept form of a line (often written <m>y = mx + b</m>) is treated as if it is the most useful form of a line.  Point-slope form is actually more important and valuable since we can easily write down the equation of a line as soon as we know its slope and <em>any</em> point that lies on it, as opposed to needing to find the <m>y</m>-intercept, which is needed for slope-intercept form.  Moreover, point-slope form plays a prominent role in calculus.
+		Slope-intercept form follows from point-slope form from the fact that replacing <m>x_0</m> with <m>0</m> gives us <m>y = y_0 + m(x-0) = y_0 + mx</m>.  In some textbooks, the slope-intercept form of a line (often written <m>y = mx + b</m>) is treated as if it is the most useful form of a line.  Point-slope form is actually more important and valuable since we can easily write down the equation of a line as soon as we know its slope and <em>any</em> point that lies on it, as opposed to needing to find the <m>y</m>-intercept, which is needed for slope-intercept form.  Moreover, point-slope form plays a prominent role in calculus.
 	</p>
 
 	<p>

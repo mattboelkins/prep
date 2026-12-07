@@ -11,20 +11,19 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet label="ws-act-changing-linear-finding-eqs">
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude" label="ws-act-changing-linear-finding-eqs">
   <activity xml:id="act-changing-linear-finding-eqs">
     <introduction>
       <p>
-			Find an equation for the line that is determined by the following conditions;
-      		write your answer in point-slope form wherever possible.
-      	</p>
-      <p/>
+			  Find an equation for the line that is determined by the following conditions;
+      	write your answer in point-slope form wherever possible.
+      </p>
     </introduction>
     <task workspace="6cm" xml:id="act-changing-linear-finding-eqs-task-0">
       <statement>
         <p>
-	            The line with slope <m>\frac{3}{7}</m> that passes through <m>(-11, -17)</m>.
-	          </p>
+	        The line with slope <m>\frac{3}{7}</m> that passes through <m>(-11, -17)</m>.
+	      </p>
       </statement>
       <hint/>
       <answer><p><m>y + 17 = \frac{3}{7}(x+11)</m></p></answer>
@@ -133,8 +132,16 @@
 	        		Find a formula for the linear function shown in the following figure.
 	        	</p>
 <!--          <figure xml:id="F-act-changing-linear-finding-eqs">
-            <caption>Plot of a linear function <m>h</m>.</caption> -->
-            <image width="50%" source="images/linear-PA-ex-3"><description><p>Graph of a function <m>y = h(x)</m> which is a straight line going through the points <m>(-2,3)</m> and <m>(4,1)</m>.</p></description></image>
+            <caption>Plot of a linear function <m>h</m>.</caption> 
+            <image width="50%" source="images/linear-PA-ex-3">-->
+            <image width="50%">
+              <prefigure xmlns="https://prefigure.org" label="prefigure-linear-PA-ex-3">
+                <xi:include href="../prefigure/chap-changing/linear-PA-ex-3.xml"/>
+              </prefigure>
+              <description>
+                <p>Graph of a function <m>y = h(x)</m> that is a straight line through <m>(-2,3)</m> and <m>(4,1)</m>.</p>
+              </description>
+            </image>
 <!--          </figure>
         </sidebyside> -->
       </statement>
