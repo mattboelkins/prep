@@ -15,8 +15,8 @@
   <activity xml:id="act-changing-aroc-graphs">
     <introduction>
       <p>
-			Sketch at least two different possible graphs that satisfy the criteria for the function stated in each part.  Make your graphs as significantly different as you can.  If it is impossible for a graph to satisfy the criteria, explain why.
-		</p>
+        Sketch at least two different possible graphs that satisfy the criteria for the function stated in each part.  Make your graphs as significantly different as you can.  If it is impossible for a graph to satisfy the criteria, explain why.
+      </p>
       <p/>
     </introduction>
     <task workspace="2.5cm" xml:id="act-changing-aroc-graphs-task-0">

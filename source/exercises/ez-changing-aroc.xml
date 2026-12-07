@@ -123,9 +123,20 @@
       </p>
 
       <figure xml:id="F-aroc-ez-position-graph">
-        <caption>The graph of <m>y = s(t)</m>, the position of the car (measured in thousands of feet from its starting location) at time <m>t</m> in minutes.</caption>
-        <image width="40%" source="images/aroc-ez-position-graph"><description><p>The graph of <m>y = s(t)</m>, the position of the car (measured in thousands of feet from its starting location) at time <m>t</m> in minutes.</p>
-        </description></image>
+        <caption>
+          The graph of <m>y = s(t)</m>, the position of the car (measured in thousands of feet from its starting location) at time <m>t</m> in minutes.
+        </caption>
+        <!-- <image width="40%" source="images/aroc-ez-position-graph"> -->
+        <image width="50%">
+          <prefigure xmlns="https://prefigure.org" label="prefigure-aroc-ez-position-graph">
+            <xi:include href="../prefigure/chap-changing/aroc-ez-position-graph.xml"/>
+          </prefigure>
+          <description>
+            <p>
+              This graph shows a position function that passes through the following key points: <m>(0,0)</m>, <m>(0,0)</m>, <m>(1,2)</m>, <m>(2,4)</m>,  <m>(3,4)</m>, <m>(4,6)</m>, <m>(5,8)</m>, <m>(7,8)</m>, <m>(8,10)</m>, <m>(9,12)</m>, <m>(10,12)</m>, <m>(11,14)</m>, and <m>(12,16)</m>.  The position function never decreases, and on the intervals <m>2 \lt t \lt 3</m>, <m>5 \lt t \lt 7</m>, and <m>9 \lt t \lt 10</m> is constant.  In between those intervals, the function rises more and more quickly on the first half of the interval, and then rises less and less quickly on the second half of the interval.  The overall graph is smooth and without sharp corners.   
+            </p>
+          </description>
+        </image>
       </figure>
 
       <p>

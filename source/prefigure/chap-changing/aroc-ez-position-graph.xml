@@ -1,7 +1,7 @@
 <diagram xmlns="https://prefigure.org" width="250" height="321" margins="5">
   <coordinates bbox="[-2,-2,12,16]">
     <group>
-      <grid id="grid" rx="(-2,1,12)" ry="(-2,1,16)"/>
+      <grid id="grid" spacings="(-2,2,12),(-2,2,16)" border="no"/>
       <axes id="axes" xlabel="t" ylabel="y"
 	    hlabels="(2,4,10)" vlabels="(2,4,14)"
 	    hticks="(2,2,10)" vticks="(2,2,14)"/>
@@ -23,7 +23,7 @@
     <graph function="f6" domain="(9,10)" />
     <graph function="f7" domain="(10,12)" />
 
-    <label p="(6,12)" alignment="west" clear-background="yes">
+    <label p="(8,12)" alignment="west" clear-background="yes">
       <m>y=s(t)</m>
     </label>
   </coordinates>
