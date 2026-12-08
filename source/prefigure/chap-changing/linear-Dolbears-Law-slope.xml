@@ -1,0 +1,24 @@
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <coordinates bbox="[-20,-10,200,100]">
+    <group>
+      <grid id="grid" spacings="(-20,20,200),(-10,10,100)" border="no"/>
+      <axes id="axes"  decorations="no"
+	    hlabels="(40,40,160)" vlabels="(20,20,80)"/>
+    </group>
+
+    <polygon points="((120,70), (120,50), (40,50))"
+	     stroke="lightgrey" thickness="4"/>
+
+    <definition>f(x)=40+1/4*x</definition>
+    <graph function="f" domain="(40,180)"/>
+    <point p="(40,50)" alignment="se" clear-background="no"><m>(40, 50)</m></point>
+    <point p="(120,70)" alignment="se" clear-background="no"><m>(120, 70)</m></point>
+    <point p="(180,85)" />
+    
+    <label anchor="(38,70)" clear-background="yes" alignment="east"> <m>m = 0.25</m> </label>
+    <label anchor="(5,95.5)" alignment="east"> <m>T</m>(degrees Fahrenheit) </label>
+    <label anchor="(200,5)" alignment="west"> <m>N</m>(chirps/min) </label>
+  </coordinates>
+
+</diagram>
+

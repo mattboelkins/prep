@@ -250,8 +250,15 @@
 
 				<figure xml:id="F-linear-ex-Dolbear-slope">
   					<caption>The linear Dolbear function with slope <m>m = 0.25</m> degrees Fahrenheit per chirp per minute.</caption>
-  					<image width="45%" source="images/linear-Dolbears-Law-slope"><description><p>The linear Dolbear function with slope <m>m = 0.25</m> degrees Fahrenheit per chirp per minute.</p>
-  					</description></image>
+  					<!-- <image width="45%" source="images/linear-Dolbears-Law-slope"> -->
+					<image width="45%">
+						<prefigure xmlns="https://prefigure.org" label="prefigure-linear-Dolbears-Law-slope">
+							<xi:include href="prefigure/chap-changing/linear-Dolbears-Law-slope.xml"/>
+						</prefigure>
+						<description>
+							<p>A plot of the Dolbear function on the interval <m>[40,85]</m> along with three points: <m>(40,50)</m>, <m>(120,70)</m>, and <m>(180,85)</m>.  In addition, the legs of the right triangle with hypotenuse from <m>(40,50)</m> to <m>(120,70)</m> are shown.</p>
+						</description>
+					</image>
   				</figure>
 			</sidebyside>
 

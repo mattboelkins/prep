@@ -1,7 +1,7 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="[12,5,5,5]">
   <coordinates bbox="[-1,-1,11,11]">
     <group>
-      <grid />
+      <grid border="no"/>
       <axes id="axes" xlabel="t" ylabel="v"
 	    hlabels="(2,2,10)" vlabels="(2,2,10)"/>
     </group>
@@ -10,7 +10,7 @@
     <definition>g(t)=9/10*t</definition>
 
     <graph function="f" domain="(0,10)"/>
-    <graph function="g" stroke="green" domain="(0,10)" tactile-dash="18 18" />
+    <graph function="g" stroke="red" domain="(0,10)" tactile-dash="18 18" />
 
     <label p="(6,5)" alignment="se" clear-background="yes">
       <m>D=g(t)</m>
