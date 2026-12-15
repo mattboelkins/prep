@@ -85,13 +85,27 @@
 	<sidebyside width="50%">
 		<figure xml:id="F-quadratic-3-CCU">
 			<caption>Three examples of quadratic functions that open up.</caption>
-			<image source="images/quadratic-3-CCU"><description><p>Three examples of quadratic functions that open up.</p>
-			</description></image>
+			<!-- <image source="images/quadratic-3-CCU"> -->
+			<image width="45%">
+				<prefigure xmlns="https://prefigure.org" label="prefigure-quadratic-3-CCU">
+					<xi:include href="prefigure/chap-changing/quadratic-3-CCU.xml"/>
+				</prefigure>
+				<description>
+					<p>Three quadratic functions that open up, labeled <m>p</m>, <m>q</m>, and <m>r</m>. The function <m>r</m> has its vertex below the <m>x</m>-axis; the function <m>q</m> has its vertex on the <m>x</m>-axis. And the function <m>p</m> has its vertex above the <m>x</m>-axis.</p>
+				</description>
+			</image>
 		</figure>
 		<figure xml:id="F-quadratic-1-CCD">
 			<caption>One example of a quadratic function that opens down.</caption>
-			<image source="images/quadratic-1-CCD"><description><p>One example of a quadratic function that opens down.</p>
-			</description></image>
+			<!-- <image source="images/quadratic-1-CCD"> -->
+			<image width="45%">
+				<prefigure xmlns="https://prefigure.org" label="prefigure-quadratic-1-CCD">
+					<xi:include href="prefigure/chap-changing/quadratic-1-CCD.xml"/>
+				</prefigure>
+				<description>
+					<p>A quadratic function <m>h</m> that opens down.  Its vertex lies in the first quadrant, its <m>y</m>-intercept is plotted, and the function has two <m>x</m>-intercepts.</p>
+				</description>
+			</image>
 		</figure>
 	</sidebyside>
 
@@ -120,13 +134,27 @@
 	<sidebyside width="50%">
 		<figure xml:id="F-quadratic-vertex-CCU">
 			<caption>The vertex of a quadratic function that opens up.</caption>
-			<image source="images/quadratic-vertex-CCU"><description><p>The vertex of a quadratic function that opens up.</p>
-			</description></image>
+			<!-- <image source="images/quadratic-vertex-CCU"> -->
+			<image width="45%">
+				<prefigure xmlns="https://prefigure.org" label="prefigure-quadratic-vertex-CCU">
+					<xi:include href="prefigure/chap-changing/quadratic-vertex-CCU.xml"/>
+				</prefigure>
+				<description>
+					<p>A quadratic function <m>p</m> that opens up, shown with its vertex labeled at the point <m>\left(\frac{-b}{2a},p\left(\frac{-b}{2a}\right)\right)</m>. In addition, the dashed vertical line of symmetry <m>x = \frac{-b}{2a}</m> is shown.</p>
+				</description>
+			</image>
 		</figure>
 		<figure xml:id="F-quadratic-vertex-CCD">
 			<caption>The vertex of a quadratic function that opens down.</caption>
-			<image source="images/quadratic-vertex-CCD"><description><p>The vertex of a quadratic function that opens down.</p>
-			</description></image>
+			<!--<image source="images/quadratic-vertex-CCD"> -->
+			<image width="45%">
+				<prefigure xmlns="https://prefigure.org" label="prefigure-quadratic-vertex-CCD">
+					<xi:include href="prefigure/chap-changing/quadratic-vertex-CCD.xml"/>
+				</prefigure>
+				<description>
+					<p>A quadratic function <m>h</m> that opens down, shown with its dashed vertical line of symmetry.</p>
+				</description>
+			</image>
 		</figure>
 	</sidebyside>
 
@@ -345,9 +373,16 @@
 					</table>
 
 					<figure xml:id="F-quadratic-linear">
-						<caption>Plot of <m>h(t) = -5t^2 + 20t + 25</m> along with line segments whose slopes correspond to average rates of change.</caption>
-						<image source="images/quadratic-change-linear"><description><p>Plot of <m>h(t) = -5t^2 + 20t + 25</m> along with line segments whose slopes correspond to average rates of change.</p>
-						</description></image>
+						<caption>Plot of <m>h(t) = -5t^2 + 20t + 25</m> along with one representative line segment whose slope corresponds to the average rate of change of <m>h</m> on the corresponding interval.</caption>
+						<!-- <image source="images/quadratic-change-linear"> -->
+						<image width="45%">
+							<prefigure xmlns="https://prefigure.org" label="prefigure-quadratic-change-linear">
+								<xi:include href="prefigure/chap-changing/quadratic-change-linear.xml"/>
+							</prefigure>
+							<description>
+								<p>Plot of <m>h(t) = -5t^2 + 20t + 25</m>, the points <m>(0,h(0))</m>, <m>(1,h(1))</m>, <m>\ldots</m>, <m>(4,h(4))</m>, and the line segment through <m>(2,h(2))</m> and <m>(3,h(3))</m>.</p>
+							</description>
+						</image>
 					</figure>
 
 	</sidebyside>

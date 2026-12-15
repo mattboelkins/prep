@@ -53,8 +53,15 @@
 
       <figure xml:id="F-ez-quadratic-find-formula">
         <caption>Two quadratic functions, <m>f</m> and <m>g</m>.</caption>
-        <image width="50%" source="images/quadratic-ez-find-formula"><description><p>Two quadratic functions, <m>f</m> and <m>g</m>.</p>
-        </description></image>
+        <!-- <image width="50%" source="images/quadratic-ez-find-formula"> -->
+        <image width="45%">
+          <prefigure xmlns="https://prefigure.org" label="prefigure-quadratic-ez-find-formula">
+						<xi:include href="../prefigure/chap-changing/quadratic-ez-find-formula.xml"/>
+					</prefigure>
+          <description>
+            <p>Two quadratic functions, <m>g</m> and <m>f</m>, are plotted on the same axes along with several important points on each graph.  The function <m>g</m> has <m>x</m>-intercepts at <m>x = -3</m> and <m>x = -1</m>, and also passes through the point <m>(-4,-6)</m>.  The function <m>f</m> has vertex <m>(2,2)</m> and <m>y</m>-intercept <m>(0,4)</m>.</p>
+          </description>
+        </image>
       </figure>
 
       <p>

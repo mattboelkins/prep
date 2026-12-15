@@ -13,13 +13,13 @@
     <graph function="p" />
 
     <point p="(2,p(2))" alignment="se">
-      <m>\left(-\frac{b}{2a},p\left(-\frac{b}{2a}\right)\right)</m>
+      <m>\left(\frac{-b}{2a},p\left(\frac{-b}{2a}\right)\right)</m>
     </point>
     <point p="(0,p(0))" />
     <point p="(4,p(4))" />
 
     <label p="(2,-2)" alignment="east">
-      <m>x=-\frac{b}{2a}</m>
+      <m>x=\frac{-b}{2a}</m>
     </label>
     <label p="(5.25,p(5.25))" alignment="nw">
       <m>p(x)</m>

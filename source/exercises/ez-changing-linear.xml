@@ -181,8 +181,13 @@
 
       <figure>
         <caption>The inverted conical tank.</caption>
-        <image width="50%" source="images/tandem-filled-conical-tank"><description><p>The inverted conical tank.</p>
-        </description></image>
+        <image width="50%" source="images/tandem-filled-conical-tank">
+          <description>
+						<p>
+							This image shows an inverted conical tank partially filled with water.  The radius of the surface of the water is labeled <m>r</m> and the height of the water is labeled <m>h</m>.  The tank has radius <m>2</m> and height <m>4</m>.
+						</p>
+					</description>
+        </image>
       </figure>
 
       <p>

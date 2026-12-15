@@ -1,7 +1,7 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="[5,5,5,5]">
   <coordinates bbox="[-1,-10,6,60]">
     <group>
-      <grid />
+      <grid border="no"/>
       <axes id="axes" xlabel="t" ylabel="h" />
     </group>
 
@@ -18,6 +18,10 @@
     <repeat parameter="k=0..4">
       <point p="(k,h(k))"/>
     </repeat>
+
+    <label anchor="(3.5,42)" alignment="e" clear-background="yes">
+      <m>m = -5</m>
+    </label>
 
   </coordinates>
 

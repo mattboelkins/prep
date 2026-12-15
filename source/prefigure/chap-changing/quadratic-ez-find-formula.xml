@@ -1,7 +1,7 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="[5,5,5,5]">
   <coordinates bbox="[-7,-7,7,7]">
     <group>
-      <grid rx="(-6,2,6)" ry="(-6,2,6)" />
+      <grid spacings="(-6,1,6),(-6,1,6)" />
       <axes id="axes" xlabel="x" ylabel="y"
 	    hlabels="(-6,2,6)" vlabels="(-6,2,6)" />
     </group>
@@ -11,7 +11,7 @@
 
     <graph function="f" />
 
-    <graph function="g" stroke="green" tactile-dash="18 18" />
+    <graph function="g" stroke="blue" tactile-dash="18 18" />
 
     <point p="(0,f(0))" />
     <point p="(2,f(2))" />
@@ -20,12 +20,12 @@
     <point p="(-1,g(-1))" />
 
     <label p="(-2,g(-2))" alignment="nw" clear-background="yes"
-	   offset="(-7,7)" >
+	   offset="(-7,1)" >
       <m>g(x)</m>
     </label>
 
     <label p="(4,4)" alignment="se" clear-background="yes"
-	   offset="(7,-7)">
+	   offset="(4,-7)">
       <m>f(x)</m>
     </label>
 
