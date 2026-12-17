@@ -144,13 +144,25 @@
 	  <sidebyside width="50%">
 	  	<figure xml:id="F-composite-aroc-a-b">
 	  		<caption><m>AV_{[a,b]}</m> is the slope of the line joining the points <m>(a,f(a))</m> and <m>(b,f(b))</m> on the graph of <m>f</m>.</caption>
-	  		<image source="images/composite-aroc-a-b"><description><p>ADD ALT TEXT TO THIS IMAGE<m>AV_{[a,b]}</m> is the slope of the line joining the points <m>(a,f(a))</m> and <m>(b,f(b))</m> on the graph of <m>f</m>.</p>
-	  		</description></image>
+	  		<image > <!-- source="images/composite-aroc-a-b" -->
+				<prefigure xmlns="https://prefigure.org" label="prefigure-composite-aroc-a-b">
+					<xi:include href="prefigure/chap-changing/composite-aroc-a-b.xml"/>
+				</prefigure> 
+				<description>
+					<p>A plot of a quadratic function <m>f</m> along with two points <m>(a,f(a))</m> and <m>(b,f(b))</m> that lie on the graph.  In addition, a plot of the line through <m>(a,f(a))</m> and <m>(b,f(b))</m>, whose slope is the average rate of change of <m>f</m> on <m>[a,b]</m>.</p>
+				</description>
+			</image>
 	  	</figure>
 	  	<figure xml:id="F-composite-aroc-a-h">
 	  		<caption><m>AV_{[a,a+h]}</m> is the slope of the line joining the points <m>(a,f(a))</m> and <m>(a,f(a+h))</m> on the graph of <m>f</m>.</caption>
-	  		<image source="images/composite-aroc-a-h"><description><p>ADD ALT TEXT TO THIS IMAGE<m>AV_{[a,a+h]}</m> is the slope of the line joining the points <m>(a,f(a))</m> and <m>(a,f(a+h))</m> on the graph of <m>f</m>.</p>
-	  		</description></image>
+	  		<image > <!-- source="images/composite-aroc-a-h" -->
+				<prefigure xmlns="https://prefigure.org" label="prefigure-composite-aroc-a-h">
+					<xi:include href="prefigure/chap-changing/composite-aroc-a-h.xml"/>
+				</prefigure> 
+				<description>
+					<p>An updated plot of the same quadratic function <m>f</m> at left, now viewing the point <m>(b,f(b))</m> as <m>(a+h,f(a+h))</m>.  In addition, the locations <m>x = a</m> and <m>x = a+h</m> on the horizontal axis are labeled, and the distance <m>h</m> between them is explicitly labeled.</p>
+				</description>
+			</image>
 	  	</figure>
 	  </sidebyside>
 

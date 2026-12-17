@@ -68,13 +68,64 @@
             <sidebyside width="50%">
               <figure xml:id="F-composite-ez-f">
                 <caption>Plot of <m>y = f(x)</m>.</caption>
-                <image source="images/composite-ez-f"><description><p>Plot of <m>y = f(x)</m>.</p>
-                </description></image>
+                <image source="images/composite-ez-f">
+                  <description>
+                     <p>
+                      This image shows a complicated piecewise-defined function that shows several different types of unusual behavior.  The viewing window is <m>-4 \lt x \lt 4</m> and <m>-4 \lt y \lt 4</m>.
+                    </p>
+                    <p>
+                      For <m>-4 \lt x \lt 2</m>, the pieces of <m>f(x)</m> are either linear or quadratic, and pass through the following points with the following behaviors: 
+                      <ul>
+                        <li>
+                          <p>
+                            on <m>-4 \lt x \lt -3</m> a concave up parabola with vertex <m>(-4,1)</m> and ending at point <m>(-3,3)</m>;
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                            on <m>-3 \le x \lt -2</m>, a linear function through <m>(-3,3)</m> and <m>(-2,2)</m>, with a small open circle at <m>(-2,2)</m>;
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                            on <m>-2 \le x \lt 1</m> (except for at the value <m>x=-1</m>) a concave up parabola with vertex <m>(0,-4)</m> and passing through points  <m>(-2,1)</m> and <m>(1,-3.25)</m>;
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                            at <m>x = -1</m>, there's a small open circle on the graph of <m>f(x)</m> at the point <m>(-1,-3.25)</m>, and a small filled circle representing the point <m>(-1,1)</m> so that <m>f(1) = 1</m>;
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                            on <m>1 \le x \lt 2</m>, a linear function through <m>(1,-3.25)</m> and <m>(2,-2.5)</m>;
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                            finally, on <m>2 \lt x \lt 4</m>, the function oscillates infinitely often between <m>y = -1.5</m> and <m>y = -3.5</m> as we approach <m>a = 2</m> from the right.  The graph looks a bit like we took a large portion of the right half of the standard sine curve, say from <m>x=0</m> to <m>x=200\pi</m>, and compressed the right end of the graph toward <m>x=0</m>, as one might do with a Slinky, and then shifted the resulting graph <m>2</m> unit to the right and <m>2.5</m> units down.  In addition, <m>f(3)</m> is not defined with a small open circle on the graph at the point <m>(3,-2.5)</m>.
+                          </p>
+                        </li>
+                      </ul> 
+                    </p>
+                  </description>
+                </image>
               </figure>
               <figure xml:id="F-composite-ez-g">
                 <caption>Plot of <m>y = g(x)</m>.</caption>
-                <image source="images/composite-ez-g"><description><p>Plot of <m>y = g(x)</m>.</p>
-                </description></image>
+                <image source="images/composite-ez-g">
+                  <description>
+                    <p>
+                      A graph of a piecewise function <m>y = g(x)</m> on the interval <m>-2.5 \lt x \lt 3.5</m> that has some <q>holes</q> and a <q>jump</q>.
+                    </p>
+                    <p>
+                      On the interval <m>-2.5 \lt x \le 1</m>, <m>g(x)</m> is the quadratic function <m>g(x) = 4-x^2</m>, except that there's a small open circle at the point <m>(0,4)</m> and a small filled circle at <m>(0,1)</m>, which indicates that <m>g(0) = 1</m>.
+                    </p>
+                    <p>
+                      On the interval <m>1 \lt x \lt 3.5</m>, <m>g(x)</m> is the linear function <m>g(x) = 3-x</m>, except that there's a small open circle at the point <m>(1,2)</m> and another small open circle at <m>(2,1)</m>; the latter open circle indicates that <m>g(2)</m> is not defined.
+                    </p>
+                  </description>
+                </image>
               </figure>
             </sidebyside>
 
@@ -299,9 +350,19 @@
             </p>
 
             <sidebyside width="50%">
-              <image source="images/tandem-h-t-blank-axes"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
-              <image source="images/tandem-V-t-blank-axes"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
-            </sidebyside>      
+              <image>
+                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-h-t-blank-axes-1-6">
+                  <xi:include href="../prefigure/chap-changing/tandem-h-t-blank-axes.xml"/>
+                </prefigure>
+                <description><p>Blank axes for plotting <m>h</m> versus <m>t</m>.</p></description>
+              </image>
+              <image>
+                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-V-t-blank-axes-1-6">
+                  <xi:include href="../prefigure/chap-changing/tandem-V-t-blank-axes.xml"/>
+                </prefigure>
+                <description><p>Blank axes for plotting <m>V</m> versus <m>t</m>.</p></description>
+              </image>
+            </sidebyside>     
 
             <p>
               Why do each of the two graphs have their respective shapes?  Write at least one sentence to explain each graph; refer explicitly to the shape of the tank and other information given in the problem.

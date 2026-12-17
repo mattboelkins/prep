@@ -6,15 +6,15 @@
     </group>
 
     <polygon points="((-3,-4),(-1,2),(1,2),(4,-1))" cliptobbox="yes"
-	     stroke="green" thickness="2" />
+	     stroke="red" thickness="2" />
     <polygon points="((-3.5,4),(-1,-1),(1,0),(3,4))" cliptobbox="yes"
 	     stroke="blue" thickness="2" tactile-dash="18 18"/>
 
-    <label p="(-2.5,2.5)" alignment="ne" clear-background="yes">
+    <label p="(-2.65,2.5)" alignment="ne" clear-background="yes">
       <m>p(x)</m>
     </label>
 
-    <label p="(-2.3,-3)" alignment="east" clear-background="yes">
+    <label p="(-2.4,-3)" alignment="east" clear-background="yes">
       <m>q(x)</m>
     </label>
 

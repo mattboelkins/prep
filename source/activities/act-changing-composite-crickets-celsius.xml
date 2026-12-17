@@ -11,13 +11,12 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet label="ws-act-changing-composite-crickets-celcius">
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude" label="ws-act-changing-composite-crickets-celcius">
   <activity xml:id="act-changing-composite-crickets-celcius">
     <introduction>
       <p>
-			Let <m>F = D(N) = 40 + 0.25N</m> be Dolbear's function that converts an input of number of chirps per minute to degrees Fahrenheit, and let <m>C = G(F) = \frac{5}{9}(F-32)</m> be the function that converts an input of degrees Fahrenheit to an output of degrees Celsius.
-		</p>
-      <p/>
+        Let <m>F = D(N) = 40 + 0.25N</m> be Dolbear's function that converts an input of number of chirps per minute to degrees Fahrenheit, and let <m>C = G(F) = \frac{5}{9}(F-32)</m> be the function that converts an input of degrees Fahrenheit to an output of degrees Celsius.
+      </p>
     </introduction>
     <task workspace="4cm" xml:id="act-changing-composite-crickets-celcius-task-0">
       <statement>
@@ -61,25 +60,7 @@
             <caption>Dolbear's function.</caption> -->
             <image>
                 <prefigure xmlns="https://prefigure.org" label="prefigure-changing-composite-Dolbears-Law-degrees-F">
-                    <diagram dimensions="(300,300)" margins="5">
-                    <definition>p1=(40,50)</definition>
-                    <definition>p2=(80,60)</definition>
-                    <definition>p3=(120,70)</definition>
-                    <definition>p4=(160,80)</definition>
-                    <definition>p5=(180,85)</definition>
-                    <coordinates bbox="(-20,-10,200,100)">
-                      <grid-axes xlabel="N \text{ (chirps/min)}"
-                      ylabel="T \text{ (degrees Fahrenheit)}"
-                      hlabels="(40,40,160)"  vlabels="(20,20,80)"
-                      spacings="((-20,20,200),(-10,10,100))"/>
-                      <line endpoints="(p1,p5)" stroke="blue" />
-                      <point p="p1"/>
-                      <point p="p2"/>
-                      <point p="p3" alignment="se" offset="(.2,0)"><m>(120,70)</m></point>
-                      <point p="p4"/>
-                      <point p="p5"/>
-                    </coordinates>
-                  </diagram>
+                    <xi:include href="../prefigure/chap-changing/composite-Dolbears-Law.xml"/>
                 </prefigure>
                 <description>
                   <p>Plot of <m>D(N)</m> with horizontal axis labeled <m>N</m> (chirps per minute) and vertical axis in degrees Fahrenheit.</p>
@@ -95,13 +76,7 @@
             <caption>Blank axes to plot <m>H = (G \circ D)(N)</m>.</caption> -->
             <image>
                 <prefigure xmlns="https://prefigure.org" label="prefigure-changing-composite-Dolbears-Law-blank">
-                    <diagram dimensions="(300,300)" margins="5">
-                      <coordinates bbox="(-20,-10,200,100)">
-                        <grid-axes xlabel="N \text{ (chirps/min)}"
-                        hlabels="(40,40,160)" vticks="(20,20,80)" decorations="no"
-                        spacings="((-20,20,200),(-10,10,100))"/>
-                      </coordinates>
-                    </diagram>
+                  <xi:include href="../prefigure/chap-changing/composite-Dolbears-Law-celsius-blank.xml"/>
                 </prefigure>
                 <description>
                   <p>Blank axes for plotting <m>H(N)</m> with horizontal axis labeled <m>N</m> (chirps per minute).</p>
