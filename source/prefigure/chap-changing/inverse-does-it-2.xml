@@ -8,10 +8,10 @@
     <definition>c=f(a)</definition>
     <definition>d=f(b)</definition>
 
-    <line p1="(0,c)" p2="(a,c)" thickness="2" stroke="#999"/>
-    <line p1="(0,d)" p2="(b,d)" thickness="2" stroke="#999"/>
-    <line p1="(a,f(a))" p2="(a,0)" thickness="2" stroke="#999"/>
-    <line p1="(b,f(b))" p2="(b,0)" thickness="2" stroke="#999"/>
+    <line p1="(0,c)" p2="(a,c)" thickness="2" stroke="#999" dash="4"/>
+    <line p1="(0,d)" p2="(b,d)" thickness="2" stroke="#999" dash="4"/>
+    <line p1="(a,f(a))" p2="(a,0)" thickness="2" stroke="#999" dash="4"/>
+    <line p1="(b,f(b))" p2="(b,0)" thickness="2" stroke="#999" dash="4"/>
 
     <graph function="f" />
 
@@ -22,7 +22,7 @@
     <point p="(0,c)" alignment="va" offset="(-8,0)"><m>c</m></point>
     <point p="(0,d)" alignment="va" offset="(-8,0)"><m>d</m></point>
 
-    <label p="(5,f(5))" alignment="se" offset="(6,-6)"><m>q(x)</m></label>
+    <label p="(5,f(5))" alignment="se" offset="(4,-1)"><m>q</m></label>
 
   </coordinates>
 

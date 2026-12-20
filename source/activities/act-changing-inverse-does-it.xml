@@ -11,13 +11,12 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet label="ws-act-changing-inverse-does-it">
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude" label="ws-act-changing-inverse-does-it">
   <activity xml:id="act-changing-inverse-does-it">
     <introduction>
       <p>
-			Determine, with justification, whether each of the following functions has an inverse function.  For each function that has an inverse function, give two examples of values of the inverse function by writing statements such as <q><m>s^{-1}(3) = 1</m></q>.
-		</p>
-      <p/>
+        Determine, with justification, whether each of the following functions has an inverse function.  For each function that has an inverse function, give two examples of values of the inverse function by writing statements such as <q><m>s^{-1}(3) = 1</m></q>.
+      </p>
     </introduction>
     <task workspace="5cm" xml:id="act-changing-inverse-does-it-task-0">
       <statement>
@@ -140,41 +139,21 @@
 
         <sidebyside widths="45% 45%">
           <image>
-                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-inverse-act-doesit-1">
-                    <diagram dimensions="(300,300)" margins="5">
-                      <coordinates bbox="[-5,-5,5,5]">
-                        <grid-axes xlabel="t" ylabel="y"/>
-                        <definition>f(x)=-2.5*atan(x)</definition>
-                        <graph function="f"/>
-                        <label p="(-4,f(-4))" alignment="ne" offset="(7,7)" clear-background="yes">
-                        <m>y=r(t)</m>
-                        </label>
-                      </coordinates>
-                    </diagram>
+                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-inverse-act-does-it-1">
+                  <xi:include href="../prefigure/chap-changing/inverse-act-does-it-1.xml"/>
                 </prefigure>
-            <description><p>Graph of a decreasing function <m>r(t)</m>that is first curving downward, goes through the origin, and starts curving upward.</p></description></image>
+                <description>
+                  <p>Graph of a decreasing function <m>r(t)</m>that is first curving downward, goes through the origin, and starts curving upward.</p>
+                </description>
+          </image>
           <image>
-                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-inverse-act-doesit-2">
-                    <diagram dimensions="(300,300)" margins="5">
-                      <coordinates bbox="[-5,-5,5,5]">
-                        <grid-axes xlabel="t" ylabel="y"/>
-                        <definition>f1(x)=-2*(x+3)+1</definition>
-                        <definition>f2(x)=2/3*x</definition>
-                        <definition>f3(x)=-x</definition>
-                        <graph function="f1" domain="(-5,-3)"/>
-                        <graph function="f2" domain="(-3,3)"/>
-                        <graph function="f3" domain="(3,5)"/>
-                        <label p="(-4,f1(-4))" alignment="ne" offset="(7,7)" clear-background="yes">
-                        <m>y=s(t)</m>
-                        </label>
-                        <point p="(-3,f1(-3))" fill="white"/>
-                        <point p="(-3,f2(-3))" fill="blue"/>
-                        <point p="(3,f2(3))" fill="white"/>
-                        <point p="(3,f3(3))" fill="blue"/>
-                      </coordinates>
-                    </diagram>
+                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-inverse-act-does-it-2">
+                  <xi:include href="../prefigure/chap-changing/inverse-act-does-it-2.xml"/>
                 </prefigure>
-            <description><p>Graph of a piecewise linear function <m>s(t)</m> whose first piece goes from <m>(-5,5)</m> to an open circle at <m>(-3,1)</m>, and whose second piece goes from a closed circle at <m>(-3,-2)</m> ending with an open circle at <m>(3,2)</m>, and whose third piece goes from a closed circle at <m>(3,-3)</m> to the edge of the graph at <m>(5,-5)</m>.</p></description></image>
+                <description>
+                  <p>Graph of a piecewise linear function <m>s(t)</m> whose first piece goes from <m>(-5,5)</m> to an open circle at <m>(-3,1)</m>, and whose second piece goes from a closed circle at <m>(-3,-2)</m> ending with an open circle at <m>(3,2)</m>, and whose third piece goes from a closed circle at <m>(3,-3)</m> to the edge of the graph at <m>(5,-5)</m>.</p>
+                </description>
+          </image>
         </sidebyside>
         <!-- <sidebyside width="45%">
             <image source="images/inverse-act-does-it-1"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>

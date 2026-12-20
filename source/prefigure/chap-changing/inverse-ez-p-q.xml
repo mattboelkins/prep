@@ -1,12 +1,12 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-4,-4,4,4]">
     <grid-axes xlabel="x" ylabel="y"
-	  hlabels="(-3,1,3)" vlabels="(-3,1,3)" />
+	  hlabels="(-2,2,2)" vlabels="(-2,2,2)" border="no"/>
 
     <polygon points="((-4,4),(-3,1),(2,-1),(4,-5))"
 	     cliptobbox="true" thickness="2" stroke="blue"/>
     <polygon points="((-4,-4),(-2,4),(4,1))"
-	     cliptobbox="true" thickness="2" stroke="green"
+	     cliptobbox="true" thickness="2" stroke="red"
 	     tactile-dash="18 18"/>
 
     <label p="(2.3,-2)" alignment="sw"

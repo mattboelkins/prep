@@ -46,8 +46,15 @@
 
       <figure xml:id="F-inverse-ez-p-q">
         <caption>Plots of the graphs of <m>p</m> and <m>q</m>.</caption>
-        <image width="50%" source="images/inverse-ez-p-q"><description><p>Plots of the graphs of <m>p</m> and <m>q</m>.</p>
-        </description></image>
+        <!-- <image width="50%" source="images/inverse-ez-p-q"> -->
+        <image width="50%">
+          <prefigure xmlns="https://prefigure.org" label="prefigure-inverse-ez-p-q">
+            <xi:include href="../prefigure/chap-changing/inverse-ez-p-q.xml"/>
+          </prefigure> 
+          <description>
+            <p>The function <m>p</m> is piecewise linear with three segments that pass through <m>(-4,4)</m>, <m>(-3,1)</m>, <m>(2,-1)</m>, and <m>(3,-3)</m>. The function <m>q</m> is also piecewise linear with two segments that pass through <m>(-4,-4)</m>, <m>(-2,4)</m>, and <m>(4,1)</m>.</p>
+          </description>
+        </image>
       </figure>
 
       <p>
@@ -91,13 +98,23 @@
           <sidebyside width="50%">
             <figure xml:id="F-inverse-ez-conical-tank">
               <caption>The conical tank.</caption>
-              <image source="images/tandem-filled-conical-tank"><description><p>The conical tank.</p>
-              </description></image>
+              <image source="images/tandem-filled-conical-tank">
+                <description>
+                  <p>An inverted cone with labeled radius <m>2</m> ft and depth <m>4</m> ft, with water partially filling the bottom of the tank.</p>
+                </description>
+              </image>
             </figure>
             <figure xml:id="F-inverse-ez-blank-axes-V-t">
               <caption>Axes to plot <m>V = g(t)</m>.</caption>
-              <image source="images/tandem-V-t-blank-axes"><description><p>Axes to plot <m>V = g(t)</m>.</p>
-              </description></image>
+              <!-- <image source="images/tandem-V-t-blank-axes"> -->
+              <image>
+                <prefigure xmlns="https://prefigure.org" label="prefigure-changing-tandem-V-t-blank-axes-ez-1-8">
+                    <xi:include href="../prefigure/chap-changing/tandem-V-t-blank-axes.xml"/>
+                </prefigure>
+                <description>
+                  <p>Blank axes for making a graph of volume versus time.</p>
+                </description>
+              </image>
             </figure>
           </sidebyside>
 

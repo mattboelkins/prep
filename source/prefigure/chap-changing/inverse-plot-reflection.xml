@@ -1,13 +1,13 @@
 <diagram xmlns="https://prefigure.org" width="350" height="350" margins="5">
   <coordinates bbox="[-4,-4,4,4]">
-    <grid-axes xlabel="x"/>
+    <grid-axes xlabel="x" border="no"/>
 
     <definition>f(x)=2^x</definition>
     <definition>g(x)=log(x)/log(2)</definition>
     <definition>h(x)=x</definition>
 
     <graph function="f" />
-    <graph function="g" domain="(0.0001,4)"/>
+    <graph function="g" domain="(0.0001,4)" dash="5"/>
     <graph function="h" stroke="#666"/>
 
     <label p="(-3,h(-3))" alignment="se" offset="(7,-7)"

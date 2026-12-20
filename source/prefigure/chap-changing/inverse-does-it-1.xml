@@ -7,19 +7,25 @@
     <definition>b=4</definition>
     <definition>c=f(a)</definition>
 
-    <line p1="(0,c)" p2="(b,c)" thickness="2" stroke="#999"/>
-    <line p1="(a,f(a))" p2="(a,0)" thickness="2" stroke="#999"/>
-    <line p1="(b,f(b))" p2="(b,0)" thickness="2" stroke="#999"/>
+    <line p1="(0,c)" p2="(b,c)" thickness="2" stroke="#999" dash="4"/>
+    <line p1="(a,f(a))" p2="(a,0)" thickness="2" stroke="#999" dash="4"/>
+    <line p1="(b,f(b))" p2="(b,0)" thickness="2" stroke="#999" dash="4"/>
 
     <graph function="f" />
 
     <point p="(a,f(a))" />
     <point p="(b,f(b))" />
-    <point p="(a,0)" alignment="ha" offset="(0,-12)"><m>a</m></point>
-    <point p="(b,0)" alignment="ha" offset="(0,-8)"><m>b</m></point>
-    <point p="(0,c)" alignment="va" offset="(-8,0)"><m>c</m></point>
+    <point p="(a,0)" alignment="ha" offset="(0,-4)"><m>a</m></point>
+    <point p="(b,0)" alignment="ha" offset="(0,-2)"><m>b</m></point>
+    <point p="(0,c)" alignment="va" offset="(-4,0)"><m>c</m></point>
+
+    <label anchor="(3,6.4)" alignment="east">
+      <m>p</m>
+    </label>
 
   </coordinates>
 
 </diagram>
+
+
 
