@@ -24,7 +24,7 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-r-translations">
               <xi:include href="../prefigure/chap-changing/transformations-act-r-translations.xml"/>
             </prefigure>
-            <description><p>A parent function <m>r(x)</m>.
+            <description><p>The parent function <m>r(x)</m> is defined piecewise.  It consists of two linear pieces and one that is slightly curved: a line segment connecting <m>(-4,-2)</m> and <m>(-2,1)</m>; a decreasing curve that bends slightly down connecting <m>(-2,1)</m> and <m>(2,-1)</m>; and a line segment connecting <m>(2,-1)</m> and <m>(4,1)</m>.
               </p>
             </description>
           </image>
@@ -36,7 +36,7 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-s-translations">
               <xi:include href="../prefigure/chap-changing/transformations-act-s-translations.xml"/>
             </prefigure>
-            <description><p>A parent function <m>s(x)</m>.
+            <description><p>The parent function <m>s(x)</m> is piecewise linear consisting of two pieces: one that connects <m>(-4,3)</m> and <m>(-2,-3)</m>, and another that connects <m>(-2,-3)</m> and <m>(4,0)</m>.
               </p>
             </description>
           </image>

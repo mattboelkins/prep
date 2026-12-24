@@ -1,0 +1,30 @@
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+    <coordinates bbox="[-4.5,-4.5,4.5,4.5]">
+        <definition>f(x)=abs(x)-2</definition>
+        <definition>g(x)=2*f(x)</definition>
+        <definition>h(x)=0.5*f(x)</definition>
+        <grid-axes xlabel="x" ylabel="y" border="no"/>
+        <vector v="(0,2)" tail="(-4,2)" tactile-v="(0,1.8)"/>
+        <vector v="(0,-0.5)" tail="(3,1)" tactile-v="(0,-0.4)"/>
+        <graph at="graph" function="f"/>
+        <graph at="graph" function="g" stroke="darkblue" dash="4"/>
+        <graph at="graph" function="h" stroke="grey" dash="12"/>
+        <!-- <polygon points="((-4,4),(0,0),(4,4))" thickness="2" stroke="blue"/> -->
+        <!-- <polygon points="((-4,1),(0,-3),(4,1))" thickness="2" stroke="red" tactile-dash="18 18"/> -->
+        <point p="(0,f(0))" alignment="sw" clear-background="yes" offset="(-2,-4)" fill="blue">
+        </point>
+        <point p="(0,g(0))" alignment="e" clear-background="yes" offset="(2,0)" fill="darkblue">
+        </point>
+        <point p="(0,h(0))" alignment="e" clear-background="yes" offset="(2,0)" fill="grey">
+        </point>
+        <label p="(3.95,1.75)" alignment="c" clear-background="yes">
+        <m>f(x)</m>
+        </label>
+        <label p="(-3.5,2.6)" alignment="se" clear-background="yes">
+        <m>v(x)</m>
+        </label>
+        <label p="(-3.85,0.6)" alignment="c" clear-background="yes">
+        <m>u(x)</m>
+        </label>
+    </coordinates>
+</diagram>

@@ -1,13 +1,13 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
     <coordinates bbox="[-4,-4,4,4]">
-        <grid-axes xlabel="x" ylabel="y"/>
+        <grid-axes xlabel="x" ylabel="y" border="no"/>
         <vector v="(0,-3)" tail="(-3,3)" tactile-v="(0,-2.8)"/>
         <polygon points="((-4,4),(0,0),(4,4))" thickness="2" stroke="blue"/>
-        <polygon points="((-4,1),(0,-3),(4,1))" thickness="2" stroke="green" tactile-dash="18 18"/>
-        <point p="(0,0)" alignment="sw" clear-background="yes" offset="(-7,-7)">
+        <polygon points="((-4,1),(0,-3),(4,1))" thickness="2" stroke="red" tactile-dash="18 18"/>
+        <point p="(0,0)" alignment="sw" clear-background="yes" offset="(-2,-4)" fill="blue">
         <m>(0,0)</m>
         </point>
-        <point p="(0,-3)" alignment="sw" clear-background="yes" offset="(-7,-7)">
+        <point p="(0,-3)" alignment="sw" clear-background="yes" offset="(-2,-4)">
         <m>(0,-3)</m>
         </point>
         <label p="(2.8,3)" alignment="nw" clear-background="yes">

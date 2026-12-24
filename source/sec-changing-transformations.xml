@@ -184,8 +184,15 @@
 		  	<sidebyside width="50%">
 				<figure xml:id="F-transformations-vert-stretch-1">
 					<caption>The parent function <m>y = f(x)</m> along with two different vertical stretches, <m>v</m> and <m>u</m>.</caption>
-					<image source="images/transformations-vert-stretch-1"><description><p>The parent function <m>y = f(x)</m> along with two different vertical stretches, <m>v</m> and <m>u</m>.</p>
-					</description></image>
+					<!-- <image source="images/transformations-vert-stretch-1"> -->
+					<image>
+						<prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-vert-stretch-1">
+							<xi:include href="prefigure/chap-changing/transformations-vert-stretch-1.xml"/>
+						</prefigure>
+						<description>
+							<p>The parent function <m>f</m> along with two different vertical stretches, <m>v</m> and <m>u</m>.</p>
+						</description>
+					</image>
 				</figure>
 				<figure xml:id="F-transformations-vert-stretch-2">
 					<caption>The parent function <m>y = f(x)</m> along with a vertical reflection, <m>z</m>, and a corresponding stretch, <m>w</m>.</caption>
