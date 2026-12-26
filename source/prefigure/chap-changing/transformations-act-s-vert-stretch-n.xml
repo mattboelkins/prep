@@ -1,6 +1,6 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-4,-5,3,4]">
-    <grid-axes xlabel="x" ylabel="y" />
+    <grid-axes xlabel="x" ylabel="y"  border="no"/>
 
     <definition>f(x)=-3-3*(x+2)</definition>
     <definition>g(x)=-3+0.5*(x+2)</definition>

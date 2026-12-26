@@ -1,24 +1,23 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
     <coordinates bbox="[-4,-3,4,6]">
 
-        <grid-axes xlabel="x" ylabel="y"/>
+        <grid-axes xlabel="x" ylabel="y" border="no"/>
 
         <definition>f(x)=-1.5*sin(pi*x)</definition>
         <definition>s(x)=-2.5*f(x+1.25) + 1.75</definition>
 
-        <graph function="f" tactile-N="200"/>
-        <graph function="s" tactile-N="200" stroke="red"/>
+        <graph function="f" tactile-N="200" stroke="#999" dash="5"/>
+        <graph function="s" tactile-N="200"/>
 
-        <point p="(1.5,1.5)" alignment="ne" clear-background="yes" offset="(4,4)" tactile-offset="(7,15)">
-        <m>(1.5,1.5)</m>
+        <point p="(1.5,1.5)" alignment="ne" clear-background="yes" fill="#999" offset="(4,4)" tactile-offset="(7,15)">
         </point>
         <point p="(.25,-2)" alignment="se" fill="blue" clear-background="yes" offset="(3,-2)" tactile-offset="(7,15)">
         <m>(0.25,-2)</m>
         </point>
-        <label p="(-2.3,1.6)" alignment="ne">
+        <label p="(3.3,-0.7)" alignment="c" clear-background="yes">
         <m>g(x)</m>
         </label>
-        <label p="(-2,5)" alignment="n">
+        <label p="(-1.9,5)" alignment="n" clear-background="yes">
         <m>s(x)</m>
         </label>
 

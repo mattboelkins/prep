@@ -1,6 +1,6 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-4,-4,4,4]">
-    <grid-axes xlabel="x" ylabel="y" />
+    <grid-axes xlabel="x" ylabel="y"  border="no"/>
 
     <definition>p=3/2</definition>
     <definition>d=4^p/2</definition>
@@ -15,9 +15,9 @@
     <definition>h2(x)=2*h(x+1)</definition>
 
     <group outline="tactile">
-      <graph function="f1" domain="(-4,-3)" stroke="#999"/>
-      <graph function="g1" domain="(-3,1)" stroke="#999"/>
-      <graph function="h1" domain="(1,4)" stroke="#999"/>
+      <graph function="f1" domain="(-4,-3)" stroke="#999" dash="5"/>
+      <graph function="g1" domain="(-3,1)" stroke="#999" dash="5"/>
+      <graph function="h1" domain="(1,4)" stroke="#999" dash="5"/>
     </group>
 
     <group outline="tactile">
@@ -29,7 +29,7 @@
     <label p="(-3,2)" alignment="ne" clear-background="yes" offset="(7,7)">
       <m>q(x)</m>
     </label>
-    <label p="(3.1,0.7)" alignment="ne" clear-background="no">
+    <label p="(2.91,0.35)" alignment="ne" clear-background="no">
       <m>s(x)</m>
     </label>
     <point p="(1,-1)" fill="#999"/>

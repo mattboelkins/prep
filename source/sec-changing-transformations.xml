@@ -178,7 +178,11 @@
 
   		<solution>
 			<p>
-				We first investigate the effects of <m>c = 2</m> and <m>c = \frac{1}{2}</m>.  For <m>v(x) = 2f(x)</m>, the algebraic impact of this transformation is that every output of <m>f</m> is multiplied by <m>2</m>.  This means that the only output that is unchanged is when <m>f(x) = 0</m>, while any other point on the graph of the original function <m>f</m> will be stretched vertically away from the <m>x</m>-axis by a factor of <m>2</m>.  We can see this in <xref ref="F-transformations-vert-stretch-1">Figure</xref> where each point on the original dark blue graph is transformed to a corresponding point whose <m>y</m>-coordinate is twice as large, as partially indicated by the red arrows.
+				We first investigate the effects of <m>c = 2</m> and <m>c = \frac{1}{2}</m>.  For <m>v(x) = 2f(x)</m>, the algebraic impact of this transformation is that every output of <m>f</m> is multiplied by <m>2</m>.  This means that the only output that is unchanged is when <m>f(x) = 0</m>, while any other point on the graph of the original function <m>f</m> will be stretched vertically away from the <m>x</m>-axis by a factor of <m>2</m>.  We can see this in <xref ref="F-transformations-vert-stretch-1">Figure</xref> where each point on the original solid blue graph is transformed to a corresponding point whose <m>y</m>-coordinate is twice as large, as partially indicated by the upward arrow from <m>(2,2)</m> to <m>(2,4)</m>.
+			</p>
+
+			<p>
+				In contrast, the transformation <m>u(x) = \frac{1}{2}f(x)</m> is stretched vertically by a factor of <m>\frac{1}{2}</m>, which has the effect of compressing the graph of <m>f</m> towards the <m>x</m>-axis, as all function outputs of <m>f</m> are multiplied by <m>\frac{1}{2}</m>.  For instance, the point <m>(3,1)</m> on the graph of <m>f</m> is transformed to the graph of <m>(3,\frac{1}{2})</m> on the graph of <m>u</m>, as indicated by the downward arrow between those points.
 			</p>
 
 		  	<sidebyside width="50%">
@@ -190,20 +194,23 @@
 							<xi:include href="prefigure/chap-changing/transformations-vert-stretch-1.xml"/>
 						</prefigure>
 						<description>
-							<p>The parent function <m>f</m> along with two different vertical stretches, <m>v</m> and <m>u</m>.</p>
+							<p>This image shows the parent function <m>f(x) = |x| - 2</m> along with two different vertical stretches, <m>v(x) = 2f(x)</m> and <m>u(x) = \frac{1}{2}f(x)</m>.  The two paragraphs that precede the image describe the figure in detail.</p>
 						</description>
 					</image>
 				</figure>
 				<figure xml:id="F-transformations-vert-stretch-2">
 					<caption>The parent function <m>y = f(x)</m> along with a vertical reflection, <m>z</m>, and a corresponding stretch, <m>w</m>.</caption>
-					<image source="images/transformations-vert-stretch-2"><description><p>The parent function <m>y = f(x)</m> along with a vertical reflection, <m>z</m>, and a corresponding stretch, <m>w</m>.</p>
-					</description></image>
+					<!-- <image source="images/transformations-vert-stretch-2"> -->
+					<image>
+						<prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-vert-stretch-2">
+							<xi:include href="prefigure/chap-changing/transformations-vert-stretch-2.xml"/>
+						</prefigure>
+						<description>
+							<p>This image shows the parent function <m>f(x) = |x| - 2</m> along with the reflection <m>v(x) = -f(x)</m> and the scaling <m>u(x) = -2f(x)</m>.  The two paragraphs that follow the image describe the figure in detail.</p>
+						</description>
+					</image>
 				</figure>
 			</sidebyside>
-
-			<p>
-				In contrast, the transformation <m>u(x) = \frac{1}{2}f(x)</m> is stretched vertically by a factor of <m>\frac{1}{2}</m>, which has the effect of compressing the graph of <m>f</m> towards the <m>x</m>-axis, as all function outputs of <m>f</m> are multiplied by <m>\frac{1}{2}</m>.  For instance, the point <m>(0,-2)</m> on the graph of <m>f</m> is transformed to the graph of <m>(0,-1)</m> on the graph of <m>u</m>, and others are transformed as indicated by the purple arrows.
-			</p>
 
 			<p>
 				To consider the situation where <m>c \lt 0</m>, we first consider the simplest case where <m>c = -1</m> in the transformation <m>z(x) = -f(x)</m>.  Here the impact of the transformation is to multiply every output of the parent function <m>f</m> by <m>-1</m>; this takes any point of form <m>(x,y)</m> and transforms it to <m>(x,-y)</m>, which means we are reflecting each point on the original function's graph across the <m>x</m>-axis to generate the resulting function's graph.  This is demonstrated in <xref ref="F-transformations-vert-stretch-2">Figure</xref> where <m>y = z(x)</m> is the reflection of <m>y = f(x)</m> across the <m>x</m>-axis.
@@ -290,22 +297,27 @@
 
 			<sidebyside width="45%">
 				<figure xml:id="F-transformations-combined-order-1">
-					<caption>The parent function <m>y = r(x)</m>.</caption>
+					<caption>The graph of the parent function <m>r(x)</m>.</caption>
 					<image>
 						<prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-combined-order-1">
 							<xi:include href="prefigure/chap-changing/transformations-combined-order-1.xml"/>
 						</prefigure>
-					<description><p>The parent function <m>y = r(x)</m>.</p>
-					</description></image>
+						<description>
+							<p>The parent function <m>r(x)</m> is defined piecewise and its graph is shown.  It consists of two linear pieces and one that is slightly curved: a line segment connecting <m>(-4,-2)</m> and <m>(-2,1)</m>; a decreasing curve that bends slightly down connecting <m>(-2,1)</m> and <m>(2,-1)</m>; and a line segment connecting <m>(2,-1)</m> and <m>(4,1)</m>.
+							</p>
+						</description>
+					</image>
 				</figure>
 				<figure xml:id="F-transformations-combined-order-2">
-					<caption>The parent function <m>y = r(x)</m> along with the horizontal shift <m>y = s(x) = r(x+1)</m>.</caption>
+					<caption>The graphs of the parent function <m>r(x)</m> (dashed) and the horizontal shift <m>s(x) = r(x+1)</m> (solid).</caption>
 					<image>
 						<prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-combined-order-2">
 							<xi:include href="prefigure/chap-changing/transformations-combined-order-2.xml"/>
 						</prefigure>
-					<description><p>The parent function <m>y = r(x)</m> along with the horizontal shift <m>y = s(x) = r(x+1)</m>.</p>
-					</description></image>
+						<description>
+							<p>The graphs of the parent function <m>r(x)</m> (dashed) and the horizontal shift <m>s(x) = r(x+1)</m> (solid).  The original point <m>(2,-1)</m> on the parent function has now moved to <m>(1,-1)</m>.</p>
+						</description>
+					</image>
 				</figure>
 			</sidebyside>
 
@@ -315,22 +327,25 @@
 
 			<sidebyside width="45%">
 				<figure xml:id="F-transformations-combined-order-3">
-					<caption>The function <m>y = q(x) = 2s(x) = 2r(x+1)</m> along with the graph of <m>s</m>.</caption>
+					<caption>The graph of <m>q(x) = 2s(x) = 2r(x+1)</m> (solid) along with the graph of <m>s(x)</m> (dashed).</caption>
 					<image>
 						<prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-combined-order-3">
 							<xi:include href="prefigure/chap-changing/transformations-combined-order-3.xml"/>
 						</prefigure>
-					<description><p>The function <m>y = q(x) = 2s(x) = 2r(x+1)</m> along with the graph of <m>s</m>.</p>
-					</description></image>
+						<description>
+							<p>The graph of <m>q(x) = 2s(x) = 2r(x+1)</m>  (solid) along with the graph of <m>s(x)</m> (dashed).  The original point <m>(2,-1)</m> on the parent function has now moved to <m>(1,-2)</m> on the graph of <m>q</m>.</p>
+						</description>
+					</image>
 				</figure>
 				<figure xml:id="F-transformations-combined-order-4">
-					<caption>The function <m>y = m(x) = q(x)-1 = 2r(x+1) - 1</m> along with the graph of <m>q</m>.</caption>
+					<caption>The graphs of <m>m(x) = q(x)-1 = 2r(x+1) - 1</m> (solid) and <m>q(x)</m> (dashed).</caption>
 					<image>
 						<prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-combined-order-4">
 							<xi:include href="prefigure/chap-changing/transformations-combined-order-4.xml"/>
 						</prefigure>
-					<description><p>The function <m>y = m(x) = q(x)-1 = 2r(x+1) - 1</m> along with the graph of <m>q</m>.</p>
-					</description></image>
+						<description><p>The graphs of <m>m(x) = q(x)-1 = 2r(x+1) - 1</m> (solid) and <m>q(x)</m> (dashed).  The original point <m>(2,-1)</m> on the parent function has now moved to <m>(1,-3)</m> on the graph of <m>m</m>.</p>
+						</description>
+					</image>
 				</figure>
 			</sidebyside>
 

@@ -1,6 +1,6 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-4,-4,4,4]">
-    <grid-axes xlabel="x" ylabel="y"/>
+    <grid-axes xlabel="x" ylabel="y" border="no"/>
 
     <definition>f(x)=2+2*(x+2)</definition>
     <definition>g(x)=2</definition>
@@ -15,11 +15,12 @@
     <point p="(-2,2)" alignment="nw" clear-background="yes" offset="(-2,2)" tactile-offset="(-7,15)">
     <m>(-2,2)</m>
     </point>
-    <label p="(2.8,1)" alignment="east">
+    <label p="(2,2)" alignment="ne" offset="(3,3)" clear-background="yes">
     <m>f(x)</m>
     </label>
 
   </coordinates>
 
 </diagram>
+
 

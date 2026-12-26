@@ -1,6 +1,6 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-4,-4,4,4]">
-    <grid-axes xlabel="x" ylabel="y" />
+    <grid-axes xlabel="x" ylabel="y" border="no" />
 
     <definition>p=3/2</definition>
     <definition>d=4^p/2</definition>
@@ -14,10 +14,10 @@
       <graph function="h" domain="(2,4)" />
     </group>
 
-    <label p="(-2,1)" alignment="nw" clear-background="yes" offset="(-7,7)">
+    <label p="(-1,1)" alignment="nw" clear-background="yes" offset="(7,7)">
       <m>r(x)</m>
     </label>
-    <point p="(2,-1)" alignment="south" clear-background="yes" offset="(0,-10)">
+    <point p="(2,-1)" alignment="south" clear-background="yes" offset="(0,-6)">
       <m>(2,-1)</m>
     </point>
 

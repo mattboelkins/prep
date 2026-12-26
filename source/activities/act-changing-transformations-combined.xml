@@ -22,12 +22,18 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-f-combined">
               <xi:include href="../prefigure/chap-changing/transformations-act-f-combined.xml"/>
             </prefigure>
-            <description><p>Graph of a piecewise linear function <m>f(x)</m> whose first piece goes from <m>(-4,2)</m> to the point <m>(-2,2)</m>, and whose second piece goes from <m>(-2,2)</m> to <m>(2,2)</m>, and whose third piece goes from <m>(2,2)</m> to the edge of the graph at <m>(4,2)</m>. The point <m>(-2,2)</m> is marked on the graph.</p></description></image>
+            <description>
+              <p>Graph of a piecewise linear function <m>f(x)</m> whose first piece goes from <m>(-4,2)</m> to the point <m>(-2,2)</m>, and whose second piece goes from <m>(-2,2)</m> to <m>(2,2)</m>, and whose third piece goes from <m>(2,2)</m> to the edge of the graph at <m>(4,2)</m>. The point <m>(-2,2)</m> is marked on the graph.</p>
+            </description>
+          </image>
           <image>
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-g-combined">
               <xi:include href="../prefigure/chap-changing/transformations-act-g-combined.xml"/>
             </prefigure>
-            <description><p>Graph of a function <m>g(x)</m> which is going up and down repeatedly, hitting peaks of <m>1.5</m> and valleys of <m>-1.5</m>.  The point <m>(1.5,1.5)</m> is marked on the graph.</p></description></image>
+            <description>
+              <p>Graph of a function <m>g(x)</m> that is oscillating up and down repeatedly, with peaks of height <m>1.5</m> and valleys of height <m>-1.5</m>.  The point <m>(1.5,1.5)</m> is marked on the graph.</p>
+            </description>
+          </image>
         </sidebyside>
       <!-- <sidebyside width="45%">
           <image source="images/transformations-act-f-combined"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
@@ -47,7 +53,9 @@
           <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-f-combined-p-ans">
             <xi:include href="../prefigure/chap-changing/transformations-act-f-combined-p.xml"/>
           </prefigure>
-          <description><p>Graph of the piecewise linear function <m>f(x)</m>, along with a transformation of <m>f</m>.</p><p>The function <m>p(x)</m> is also piecewise linear, but has been flipped upside-down, shrunk vertically so that the slopes of each line are half what they are in <m>g</m>, and shifted to the right. The point <m>(-1,1)</m> is marked on the graph of <m>p</m>.</p></description>
+          <description>
+            <p>Graph of the original piecewise linear function <m>f(x)</m> (dashed), along with the function <m>p(x)</m> (solid) that is the described transformation of <m>f(x)</m>.</p><p>The function <m>p(x)</m> is also piecewise linear, but has been flipped upside-down, shrunk vertically so that the absolute values of the slopes of each line are half what they are on <m>f(x)</m>, and shifted to the right. The point <m>(-1,1)</m> is marked on the graph of <m>p(x)</m>.</p>
+          </description>
         </image>
       </answer>
       <solution>
@@ -62,7 +70,9 @@
           <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-f-combined-p-soln">
             <xi:include href="../prefigure/chap-changing/transformations-act-f-combined-p.xml"/>
           </prefigure>
-          <description><p>Graph of the piecewise linear function <m>f(x)</m>, along with a transformation of <m>f</m>.</p><p>The function <m>p(x)</m> is also piecewise linear, but has been flipped upside-down, shrunk vertically so that the slopes of each line are half the magnitude of what they are in <m>g</m>, and shifted to the right. The point <m>(-1,1)</m> is marked on the graph of <m>p</m>.</p></description>
+          <description>
+            <p>Graph of the original piecewise linear function <m>f(x)</m> (dashed), along with the function <m>p(x)</m> (solid) that is the described transformation of <m>f(x)</m>.</p><p>The function <m>p(x)</m> is also piecewise linear, but has been flipped upside-down, shrunk vertically so that the absolute values of the slopes of each line are half what they are on <m>f(x)</m>, and shifted to the right. The point <m>(-1,1)</m> is marked on the graph of <m>p(x)</m>.</p>
+          </description>
         </image>
 
         <!-- <image width="50%" source="solution-images/Activity1.8.4a.png"/> -->
@@ -81,7 +91,9 @@
           <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-g-combined-q-ans">
             <xi:include href="../prefigure/chap-changing/transformations-act-g-combined-q.xml"/>
           </prefigure>
-          <description><p>Graph of the function <m>g(x)</m>, along with a transformation of <m>g</m>.</p><p>The function <m>g</m> is going up and down repeatedly, hitting peaks of <m>1.5</m> and valleys of <m>-1.5</m>.  The point <m>(1.5,1.5)</m> is marked on the graph of <m>g</m>.</p><p>The function <m>q(x)</m> is also going up and down repeatedly, but reaches higher peaks and valleys and has been shifted horizontally. The point <m>(1,2.25)</m> is marked on the graph of <m>q</m>.</p></description>
+          <description>
+            <p>Graph of the original function <m>g(x)</m> (dashed), along with the described transformation <m>q(x)</m> (solid) of <m>g(x)</m>.</p><p>The function <m>g(x)</m> is  is oscillating up and down repeatedly, with peaks of height <m>1.5</m> and valleys of height <m>-1.5</m>, with the point <m>(1.5,1.5)</m> is noted on the graph.</p><p>The function <m>q(x)</m> is also oscillating up and down repeatedly, but reaches higher peaks and valleys and has been shifted horizontally. The point <m>(1,2.25)</m> is marked on the graph of <m>q(x)</m>.</p>
+          </description>
         </image>
       </answer>
       <solution>
@@ -96,7 +108,10 @@
           <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-g-combined-q-soln">
             <xi:include href="../prefigure/chap-changing/transformations-act-g-combined-q.xml"/>
           </prefigure>
-          <description><p>Graph of the function <m>g(x)</m>, along with a transformation of <m>g</m>.</p><p>The function <m>g</m> is going up and down repeatedly, hitting peaks of <m>1.5</m> and valleys of <m>-1.5</m>.  The point <m>(1.5,1.5)</m> is marked on the graph of <m>g</m>.</p><p>The function <m>q(x)</m> is also going up and down repeatedly, but reaches higher peaks and valleys and has been shifted horizontally. The point <m>(1,2.25)</m> is marked on the graph of <m>q</m>.</p></description></image>
+          <description>
+            <p>Graph of the original function <m>g(x)</m> (dashed), along with the described transformation <m>q(x)</m> (solid) of <m>g(x)</m>.</p><p>The function <m>g(x)</m> is  is oscillating up and down repeatedly, with peaks of height <m>1.5</m> and valleys of height <m>-1.5</m>, with the point <m>(1.5,1.5)</m> is noted on the graph.</p><p>The function <m>q(x)</m> is also oscillating up and down repeatedly, but reaches higher peaks and valleys and has been shifted horizontally. The point <m>(1,2.25)</m> is marked on the graph of <m>q(x)</m>.</p>
+          </description>
+        </image>
 
         <!-- <image width="50%" source="solution-images/Activity1.8.4b.png"/> -->
       </solution>
@@ -132,7 +147,10 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-g-combined-2">
                 <xi:include href="../prefigure/chap-changing/transformations-act-g-combined.xml"/>
             </prefigure>
-            <description><p>Graph of a function <m>g(x)</m> which is going up and down repeatedly, hitting peaks of <m>1.5</m> and valleys of <m>-1.5</m>.  The point <m>(1.5,1.5)</m> is marked on the graph.</p></description></image>
+            <description>
+              <p>Graph of a function <m>g(x)</m> that is oscillating up and down repeatedly, with peaks of height <m>1.5</m> and valleys of height <m>-1.5</m>.  The point <m>(1.5,1.5)</m> is marked on the graph.</p>
+            </description>
+        </image>
         <!-- <sidebyside width="45%">
           <image width="50%" source="images/transformations-act-g-combined"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
         </sidebyside> -->
@@ -143,7 +161,10 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-g-combined-s-ans">
                 <xi:include href="../prefigure/chap-changing/transformations-act-g-combined-s.xml"/>
             </prefigure>
-            <description><p>Graph of a function <m>g(x)</m> which is going up and down repeatedly, hitting peaks of <m>1.5</m> and valleys of <m>-1.5</m>.  The point <m>(1.5,1.5)</m> is marked on the graph.</p></description></image>
+            <description>
+              <p>Graph of the original function <m>g(x)</m> (dashed) that is oscillating up and down repeatedly, with peaks of height <m>1.5</m> and valleys of height <m>-1.5</m>, along with the point <m>(1.5,1.5)</m> noted on the graph.  In addition, the described transformation <m>s(x)</m> (solid), that has much larger oscillations, is shifted vertically, and shifted horizontally, with the point <m>(0.5,-2)</m> marked on the graph.</p>
+            </description>
+        </image>
       </answer>
       <solution>
         <p>
@@ -154,7 +175,10 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-g-combined-s-soln">
                 <xi:include href="../prefigure/chap-changing/transformations-act-g-combined-s.xml"/>
             </prefigure>
-            <description><p>Graph of a function <m>g(x)</m> which is going up and down repeatedly, hitting peaks of <m>1.5</m> and valleys of <m>-1.5</m>.  The point <m>(1.5,1.5)</m> is marked on the graph.</p></description></image>
+            <description>
+              <p>Graph of the original function <m>g(x)</m> (dashed) that is oscillating up and down repeatedly, with peaks of height <m>1.5</m> and valleys of height <m>-1.5</m>, along with the point <m>(1.5,1.5)</m> noted on the graph.  In addition, the described transformation <m>s(x)</m> (solid), that has much larger oscillations, is shifted vertically, and shifted horizontally, with the point <m>(0.5,-2)</m> marked on the graph.</p>
+            </description>
+        </image>
         <!-- <image width="50%" source="solution-images/Activity1.8.4d.png"/> -->
       </solution>
     </task>

@@ -152,13 +152,25 @@
             <sidebyside width="50%">
               <figure xml:id="F-ez-transformations-blank-axes">
                 <caption>Axes for plotting <m>f</m>, <m>g</m>, <m>h</m>, <m>k</m>, and <m>m</m> in part (a).</caption>
-                <image source="images/functions-y-x-blank-axes"><description><p>Axes for plotting <m>f</m>, <m>g</m>, <m>h</m>, <m>k</m>, and <m>m</m> in part (a).</p>
-                </description></image>
+                <!-- <image source="images/functions-y-x-blank-axes"> -->
+                <image>
+                  <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-ez-blank-axes-1">
+                    <xi:include href="../prefigure/chap-changing/transformations-ez-blank-axes-1.xml"/>
+                  </prefigure>
+                  <description><p>Blank axes on the window <m>[-2,8] \times [-2,8]</m>.</p>
+                  </description>
+                </image>
               </figure>
               <figure xml:id="F-ez-transformations-blank-axes-2">
                 <caption>Axes for plotting <m>f</m>, <m>r</m>, and <m>s</m> from parts (c) and (d).</caption>
-                <image source="images/functions-y-x-blank-axes-centered-low"><description><p>Axes for plotting <m>f</m>, <m>r</m>, and <m>s</m> from parts (c) and (d).</p>
-                </description></image>
+                <!-- <image source="images/functions-y-x-blank-axes-centered-low"> -->
+                <image>
+                  <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-ez-blank-axes-2">
+                    <xi:include href="../prefigure/chap-changing/transformations-ez-blank-axes-2.xml"/>
+                  </prefigure>
+                  <description><p>Blank axes on the window <m>[-5,5] \times [-2,8]</m>.</p>
+                  </description>
+                </image>
               </figure>
             </sidebyside>
           </li>

@@ -1,6 +1,6 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-4,-4,4,4]">
-    <grid/>
+    <grid border="no"/>
     <axes ylabel="y"><xlabel alignment="sw"><m>x</m></xlabel></axes>
 
     <definition>p=3/2</definition>

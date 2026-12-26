@@ -15,14 +15,15 @@
   <activity xml:id="act-changing-transformations-vert-stretch">
     <introduction>
       <p>
-			Consider the functions <m>r</m> and <m>s</m> given in the figures below.
-		</p>
+        Consider the functions <m>r</m> and <m>s</m> given in the figures below.
+      </p>
     <sidebyside width="45%">
           <image>
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-r-translations-2">
               <xi:include href="../prefigure/chap-changing/transformations-act-r-translations.xml"/>
             </prefigure>
-            <description><p>A parent function <m>r(x)</m>.
+            <description>
+              <p>The parent function <m>r(x)</m> is defined piecewise.  It consists of two linear pieces and one that is slightly curved: a line segment connecting <m>(-4,-2)</m> and <m>(-2,1)</m>; a decreasing curve that bends slightly down connecting <m>(-2,1)</m> and <m>(2,-1)</m>; and a line segment connecting <m>(2,-1)</m> and <m>(4,1)</m>.
               </p>
             </description>
           </image>
@@ -34,7 +35,8 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-s-translations-2">
               <xi:include href="../prefigure/chap-changing/transformations-act-s-translations.xml"/>
             </prefigure>
-            <description><p>A parent function <m>s(x)</m>.
+            <description>
+              <p>The parent function <m>s(x)</m> is piecewise linear consisting of two pieces: one that connects <m>(-4,3)</m> and <m>(-2,-3)</m>, and another that connects <m>(-2,-3)</m> and <m>(4,0)</m>.
               </p>
             </description>
           </image>
@@ -59,7 +61,8 @@
           <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-r-vert-stretch-g-h-ans">
               <xi:include href="../prefigure/chap-changing/transformations-act-r-vert-stretch-g-h.xml"/>
             </prefigure>
-            <description><p>A parent function <m>r(x)</m> along with two transformations: <m>g(x)</m> which stretches vertical heights by a factor of 3, and <m>h(x)</m> which vertically compresses vertical heights by a factor of 1/3.
+            <description>
+              <p>The  parent function <m>r(x)</m> along with two transformations: <m>g(x)</m> which stretches vertical heights by a factor of 3, and <m>h(x)</m> which vertically compresses vertical heights by a factor of 1/3.
               </p>
             </description>
           </image>
@@ -77,7 +80,8 @@
           <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-r-vert-stretch-g-h-soln">
               <xi:include href="../prefigure/chap-changing/transformations-act-r-vert-stretch-g-h.xml"/>
             </prefigure>
-            <description><p>A parent function <m>r(x)</m> along with two transformations: <m>g(x)</m> which stretches vertical heights by a factor of 3, and <m>h(x)</m> which vertically compresses vertical heights by a factor of 1/3.
+            <description>
+              <p>The parent function <m>r(x)</m> along with two transformations: <m>g(x)</m> which stretches vertical heights by a factor of 3, and <m>h(x)</m> which vertically compresses vertical heights by a factor of 1/3.
               </p>
             </description>
           </image>
@@ -101,7 +105,8 @@
           <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-s-vert-stretch-j-k-ans">
             <xi:include href="../prefigure/chap-changing/transformations-act-s-vert-stretch-j-k.xml"/>
           </prefigure>
-          <description><p>A parent function <m>s(x)</m> along with two transformations: <m>k(x)</m> which reflects heights over the <m>x</m>-axis and <m>j(x)</m> which reflects and vertically compresses vertical heights by a factor of 1/2.
+          <description>
+            <p>The parent function <m>s(x)</m> along with two transformations: <m>k(x)</m> which reflects heights over the <m>x</m>-axis and <m>j(x)</m> which reflects and vertically compresses vertical heights by a factor of 1/2.
             </p>
           </description>
         </image>
@@ -119,7 +124,8 @@
           <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-s-vert-stretch-j-k-soln">
               <xi:include href="../prefigure/chap-changing/transformations-act-s-vert-stretch-j-k.xml"/>
             </prefigure>
-            <description><p>A parent function <m>s(x)</m> along with two transformations: <m>k(x)</m> which reflects heights over the <m>x</m>-axis and <m>j(x)</m> which reflects and vertically compresses vertical heights by a factor of 1/2.
+            <description>
+              <p>The parent function <m>s(x)</m> along with two transformations: <m>k(x)</m> which reflects heights over the <m>x</m>-axis and <m>j(x)</m> which reflects and vertically compresses vertical heights by a factor of 1/2.
               </p>
             </description>
           </image>
@@ -136,7 +142,8 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-r-translations-3">
               <xi:include href="../prefigure/chap-changing/transformations-act-r-translations.xml"/>
             </prefigure>
-            <description><p>A parent function <m>r(x)</m>.
+            <description>
+              <p>The parent function <m>r(x)</m> is defined piecewise.  It consists of two linear pieces and one that is slightly curved: a line segment connecting <m>(-4,-2)</m> and <m>(-2,1)</m>; a decreasing curve that bends slightly down connecting <m>(-2,1)</m> and <m>(2,-1)</m>; and a line segment connecting <m>(2,-1)</m> and <m>(4,1)</m>.
               </p>
             </description>
           </image>
@@ -144,7 +151,8 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-s-translations-3">
               <xi:include href="../prefigure/chap-changing/transformations-act-s-translations.xml"/>
             </prefigure>
-            <description><p>A parent function <m>s(x)</m>.
+            <description>
+              <p>The parent function <m>s(x)</m> is piecewise linear consisting of two pieces: one that connects <m>(-4,3)</m> and <m>(-2,-3)</m>, and another that connects <m>(-2,-3)</m> and <m>(4,0)</m>.
               </p>
             </description>
           </image>
@@ -160,7 +168,7 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-r-vert-stretch-m-ans">
                 <xi:include href="../prefigure/chap-changing/transformations-act-r-vert-stretch-m.xml"/>
               </prefigure>
-              <description><p>A parent function <m>r(x)</m> along with a transformation <m>m(x)</m> which shifts left 1 unit, stretches vertical heights by a factor of 2, and shifts down by 1 unit.
+              <description><p>The parent function <m>r(x)</m> along with a transformation <m>m(x)</m> which shifts left 1 unit, stretches vertical heights by a factor of 2, and shifts down by 1 unit.
                 </p>
               </description>
           </image>
@@ -168,7 +176,7 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-s-vert-stretch-n-ans">
                 <xi:include href="../prefigure/chap-changing/transformations-act-s-vert-stretch-n.xml"/>
               </prefigure>
-              <description><p>A parent function <m>s(x)</m> along with a transformation <m>n(x)</m> which shifts right 2 units, compresses vertical heights by a factor of 1/2, and shifts up by 2 units.
+              <description><p>The parent function <m>s(x)</m> along with a transformation <m>n(x)</m> which shifts right 2 units, compresses vertical heights by a factor of 1/2, and shifts up by 2 units.
                 </p>
               </description>
           </image>
@@ -189,7 +197,7 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-r-vert-stretch-m-soln">
                 <xi:include href="../prefigure/chap-changing/transformations-act-r-vert-stretch-m.xml"/>
               </prefigure>
-              <description><p>A parent function <m>r(x)</m> along with a transformation <m>m(x)</m> which shifts left 1 unit, stretches vertical heights by a factor of 2, and shifts down by 1 unit.
+              <description><p>The parent function <m>r(x)</m> along with a transformation <m>m(x)</m> which shifts left 1 unit, stretches vertical heights by a factor of 2, and shifts down by 1 unit.
                 </p>
               </description>
           </image>
@@ -197,7 +205,7 @@
             <prefigure xmlns="https://prefigure.org" label="prefigure-changing-transformations-act-s-vert-stretch-n-soln">
                 <xi:include href="../prefigure/chap-changing/transformations-act-s-vert-stretch-n.xml"/>
               </prefigure>
-              <description><p>A parent function <m>s(x)</m> along with a transformation <m>n(x)</m> which shifts right 2 units, compresses vertical heights by a factor of 1/2, and shifts up by 2 units.
+              <description><p>The parent function <m>s(x)</m> along with a transformation <m>n(x)</m> which shifts right 2 units, compresses vertical heights by a factor of 1/2, and shifts up by 2 units.
                 </p>
               </description>
           </image>

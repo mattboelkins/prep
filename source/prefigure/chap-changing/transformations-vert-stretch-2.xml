@@ -1,0 +1,29 @@
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+    <coordinates bbox="[-4.5,-4.5,4.5,4.5]">
+        <definition>f(x)=abs(x)-2</definition>
+        <definition>z(x)=-1*f(x)</definition>
+        <definition>w(x)=-2*f(x)</definition>
+        <grid-axes xlabel="x" ylabel="y" border="no"/>
+
+        <graph at="graph" function="f"/>
+        <graph at="graph" function="z" stroke="darkblue" dash="4"/>
+        <graph at="graph" function="w" stroke="grey" dash="12"/>
+        <!-- <polygon points="((-4,4),(0,0),(4,4))" thickness="2" stroke="blue"/> -->
+        <!-- <polygon points="((-4,1),(0,-3),(4,1))" thickness="2" stroke="red" tactile-dash="18 18"/> -->
+        <point p="(0,f(0))" alignment="sw" clear-background="yes" offset="(-2,-4)" fill="blue">
+        </point>
+        <point p="(0,g(0))" alignment="e" clear-background="yes" offset="(2,0)" fill="darkblue">
+        </point>
+        <point p="(0,h(0))" alignment="e" clear-background="yes" offset="(2,0)" fill="grey">
+        </point>
+        <label p="(3.95,1.75)" alignment="c" clear-background="yes">
+        <m>f(x)</m>
+        </label>
+        <label p="(-4.25,-1.2)" alignment="se" clear-background="yes">
+        <m>z(x)</m>
+        </label>
+        <label p="(3.2,-2.4)" alignment="c" clear-background="yes">
+        <m>w(x)</m>
+        </label>
+    </coordinates>
+</diagram>

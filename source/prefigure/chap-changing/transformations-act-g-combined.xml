@@ -1,7 +1,7 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-4,-4,4,4]">
 
-    <grid-axes xlabel="x" ylabel="y"/>
+    <grid-axes xlabel="x" ylabel="y" border="no"/>
 
     <definition>f(x)=-1.5*sin(pi*x)</definition>
 
@@ -10,7 +10,7 @@
     <point p="(1.5,1.5)" alignment="ne" clear-background="yes" offset="(1,4)" tactile-offset="(7,15)">
     <m>(1.5,1.5)</m>
     </point>
-    <label p="(-2.5,2)" alignment="ne">
+    <label p="(-2.5,1.75)" alignment="ne" clear-background="yes">
     <m>g(x)</m>
     </label>
 

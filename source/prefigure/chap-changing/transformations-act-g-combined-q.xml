@@ -1,26 +1,26 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
     <coordinates bbox="[-4,-4,4,4]">
-        <grid-axes xlabel="x" ylabel="y"/>
+        <grid-axes xlabel="x" ylabel="y" border="no"/>
 
         <definition>f(x)=-1.5*sin(pi*x)</definition>
         <definition>g(x)=2*f(x+0.5)-0.75</definition>
 
-        <graph function="f" tactile-N="200"/>
-        <graph function="g" tactile-N="200" stroke="red"/>
+        <graph function="f" tactile-N="200"  stroke="#999" dash="5"/>
+        <graph function="g" tactile-N="200" />
 
-        <point p="(1.5,1.5)" alignment="ne" clear-background="yes" offset="(7,10)" tactile-offset="(7,15)">
-        <m>(1.5,1.5)</m>
+        <point p="(1.5,1.5)" alignment="ne" clear-background="yes" offset="(7,10)" tactile-offset="(7,15)" fill="#999">
         </point>
-        <point p="(1,2.25)" alignment="nw" fill="blue" clear-background="yes" offset="(7,7)" tactile-offset="(7,15)">
+        <point p="(1,2.25)" alignment="nw" clear-background="yes" offset="(7,7)" tactile-offset="(7,15)">
         <m>(1,2.25)</m>
         </point>
-        <label p="(-2.5,1.6)" alignment="ne">
+        <label p="(-2.5,1.57)" alignment="ne" clear-background="yes">
         <m>g(x)</m>
         </label>
-        <label p="(-3,2.3)" alignment="n">
+        <label p="(-3,2.4)" alignment="n" clear-background="yes">
         <m>q(x)</m>
         </label>
 
     </coordinates>
 
 </diagram>
+
