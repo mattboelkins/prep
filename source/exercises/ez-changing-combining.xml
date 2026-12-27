@@ -106,13 +106,28 @@
       <sidebyside width="50%">
         <figure xml:id="F-combining-ez-piecewise-s">
           <caption>The graph of a piecewise function, <m>s</m>.</caption>
-          <image source="images/inverse-act-does-it-2"><description><p>The graph of a piecewise function, <m>s</m>.</p>
-          </description></image>
+          <!-- <image source="images/inverse-act-does-it-2"> -->
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-changing-combining-ez-s-3">
+              <xi:include href="../prefigure/chap-changing/inverse-act-does-it-2.xml"/>
+            </prefigure>
+            <description>
+              <p>Graph of a piecewise linear function <m>s(t)</m> whose first piece goes from <m>(-5,5)</m> to an open circle at <m>(-3,1)</m>, and whose second piece goes from a closed circle at <m>(-3,-2)</m> ending with an open circle at <m>(3,2)</m>, and whose third piece goes from a closed circle at <m>(3,-3)</m> to the edge of the graph at <m>(5,-5)</m>.</p>
+            </description>
+          </image>
         </figure>
         <figure xml:id="F-combining-ez-piecewise-g">
           <caption>The graph of a piecewise function, <m>g</m>.</caption>
-          <image source="images/functions-act-is-it-2"><description><p>The graph of a piecewise function, <m>g</m>.</p>
-          </description></image>
+          <!-- <image source="images/functions-act-is-it-2"> -->
+          <image>  
+            <prefigure xmlns="https://prefigure.org" label="prefigure-changing-combining-ez-g-3">
+              <xi:include href="../prefigure/chap-changing/composite-ez-g.xml"/>
+            </prefigure>
+            <description>
+              <p>A piecewise function <m>g(x)</m>. The first portion is a parabola opening downward, with an open circle at the vertex <m>(0,4)</m> and a closed circle at the point <m>(0,1)</m>.  The first portion ends at a closed circle at <m>(1,3)</m>.  The second portion is a line segment starting at an open circle at <m>(1,2)</m> passing through an open circle at <m>(2,1)</m>, and continuing to the edge of the graph.
+              </p>
+            </description>
+          </image>
         </figure>
       </sidebyside>
 
@@ -281,10 +296,38 @@
                 Provide clear scale and note key points on the graph.
               </p>
 
-              <sidebyside width="50%">
+<!--          <sidebyside width="50%">
                 <image source="images/aroc-s-t-blank-axes"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
                 <image source="images/tandem-V-t-blank-axes"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+              </sidebyside>. -->
+
+              <sidebyside width="50%">
+                <figure xml:id="F-combining-ez-axes-s">
+                  <caption>Blank axes for plotting <m>s(t)</m>.</caption>
+                  <!-- <image source="images/inverse-act-does-it-2"> -->
+                  <image>
+                    <prefigure xmlns="https://prefigure.org" label="prefigure-changing-combining-blank-s-3">
+                      <xi:include href="../prefigure/chap-changing/aroc-s-t-blank-axes.xml"/>
+                    </prefigure>
+                    <description>
+                      <p>Blank grid and axes on the window <m>[-1,6] \times [-1,6]</m>.</p>
+                    </description>
+                  </image>
+                </figure>
+                <figure xml:id="F-combining-ez-axes-V">
+                  <caption>Blank axes for plotting <m>V(t)</m>.</caption>
+                  <!-- <image source="images/functions-act-is-it-2"> -->
+                  <image>  
+                    <prefigure xmlns="https://prefigure.org" label="prefigure-changing-combining-blank-V-3">
+                      <xi:include href="../prefigure/chap-changing/tandem-V-t-blank-axes.xml"/>
+                    </prefigure>
+                    <description>
+                      <p>Blank grid and axes on the window <m>[-1,6] \times [-1,6]</m>.</p>
+                    </description>
+                  </image>
+                </figure>
               </sidebyside>
+
             </li>
 
             <li>

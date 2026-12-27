@@ -2,7 +2,7 @@
   <coordinates bbox="[-2.5,-1.5,3.5,4.5]">
 
     <grid-axes hlabels="(-2,1,3)" vlabels="(-1,1,3)"
-	    xlabel="x" ylabel="y" spacings="((-2.5,0.5,3.5),(-1.5,0.5,4.5))"/>
+	    xlabel="x" ylabel="y" spacings="((-2.5,0.5,3.5),(-1.5,0.5,4.5))" border="no"/>
 
     <line p1="(-3,4)" p2="(-1,3)" cliptobbox="yes"
 	  stroke="blue" thickness="2"/>
@@ -17,7 +17,7 @@
     <point p="(1,1)" fill="white"/>
     <point p="(2,0.25)" fill="white"/>
 
-    <label p="(-1,3.75)" alignment="n" clear-background="yes">
+    <label p="(-1.25,3.5)" alignment="n" clear-background="yes">
       <m>f(x)</m>
     </label>
 

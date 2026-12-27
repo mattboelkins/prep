@@ -1,9 +1,7 @@
 <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-4,-4,4,4]">
     <group>
-      <grid id="grid" />
-      <axes id="axes"
-	    xlabel="x" ylabel="y"/>
+      <grid-axes id="grid-axes" border="no" xlabel="x" ylabel="y"/>
     </group>
 
     <group outline="tactile">
@@ -13,13 +11,13 @@
 	    stroke="blue" thickness="2"/>
     </group>
 
-    <label p="(-2,1.7)" alignment="sw">
+    <label p="(-2,1.7)" alignment="sw" clear-background="yes">
       <m>y=-x</m>
     </label>
-    <label p="(2,1.7)" alignment="se">
+    <label p="(2,1.7)" alignment="se" clear-background="yes">
       <m>y=x</m>
     </label>
-    <label p="(2.8,3)" alignment="nw">
+    <label p="(2.8,3)" alignment="nw" clear-background="yes">
       <m>A(x)</m>
     </label>
 

@@ -157,18 +157,20 @@
 		      note that the units on <m>S(t)</m> are dollars per share.
 		      How is the total value, <m>V(t)</m>, of the held stock on day <m>t</m> determined?
 		    </p>
-
-		    <p>
-		    	<em>Solution</em>.  Observe that the units on <m>N(t)</m> are <q>shares</q> and the units on <m>S(t)</m> are <q>dollars per share</q>.  Thus when we compute the product
+		</statement>
+		<solution>
+			<p>
+				Observe that the units on <m>N(t)</m> are <q>shares</q> and the units on <m>S(t)</m> are <q>dollars per share</q>.  Thus when we compute the product
 		    	<md>
 		        	N(t) \, \text{shares}  \cdot S(t) \, \text{dollars per share}
 		      	</md>,
 		      	it follows that the resulting units are <q>dollars</q>, which is the total value of held stock.  Hence,
 		      	<md>
 		      		V(t) = N(t) \cdot S(t)
-		      	</md>.
-		    </p>
-		</statement>
+		      	</md>.				
+			</p>
+		</solution>
+		
 	</example>
 
 	<xi:include href="./activities/act-changing-combining-context.xml"/>
@@ -210,8 +212,15 @@
             </stack>
   		<figure xml:id="F-combining-defn-abs-val">
   			<caption>A plot of the absolute value function, <m>A(x) = |x|</m>.</caption>
-  			<image source="images/combining-piecewise-abs-val"><description><p>A plot of the absolute value function, <m>A(x) = |x|</m>.</p>
-  			</description></image>
+  			<!-- <image source="images/combining-piecewise-abs-val"> -->
+			<image>
+				<prefigure xmlns="https://prefigure.org" label="prefigure-changing-combining-piecewise-abs-val">
+					<xi:include href="prefigure/chap-changing/combining-piecewise-abs-val.xml"/>
+				</prefigure>
+				<description>
+					<p>On the window <m>[-4,4] \times [-4,4]</m>, the line <m>y = -x</m> is shown on the domain <m>[-4,0]</m>; in addition, the line <m>y = x</m> is shown on the domain <m>[0,4]</m>.  Together, these pieces result in the graph of the absolute value function, <m>A(x) = |x|</m>.</p>
+  				</description>
+			</image>
   		</figure>
   	</sidebyside>
 
