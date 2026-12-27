@@ -1,36 +1,36 @@
-<diagram xmlns="https://prefigure.org" width="350" height="250" margins="[20,20,5,5]">
-  <coordinates bbox="[0,-1,48,8]">
+<diagram xmlns="https://prefigure.org" width="360" height="220" margins="[30,30,20,20]">
+  <coordinates bbox="[0,0,50,10]">
     <group>
-      <clip lower-left="(0,0)" dimensions="(50,10)">
-	<grid id="grid" rx="(0,3,48)" ry="(0,1,8)"/>
-      </clip>
+
+	    <grid id="grid" spacings="(0,3,48),(0,1,12)" border="no"/>
+
       <axes id="axes" decorations="no"
 	    ylabel="h"
 	    hlabels="(6,6,48)" vlabels="(2,2,6)"
-	    hticks="(6,6,48)" vticks="(0,1,8)"/>
+	    hticks="(6,6,48)" vticks="(0,1,9)"/>
     </group>
 
     <definition>r=12/pi</definition>
     <definition>f(x)=r-r*cos(x/12*pi)</definition>
-    <line p1="(3,0)" p2="(3,f(3))" stroke="green" tactile-dash="8 8" />
-    <line p1="(15,0)" p2="(15,f(15))" stroke="green" tactile-dash="8 8" />
-    <graph function="f"/>
+    <line p1="(3,0)" p2="(3,f(3))" stroke="red" dash="5" tactile-dash="8 8" />
+    <line p1="(15,0)" p2="(15,f(15))" stroke="red" dash="5" tactile-dash="8 8" />
+    <graph function="f" stroke="darkblue"/>
     <repeat parameter="k=0..16">
       <point p="(3*k, f(3*k))"/>
     </repeat>
 
     <label p="(3,f(3))" alignment="east" clear-background="yes"
-	   offset="(12,-8)">
+	   offset="(10,-4)">
       <m>(3,f(3))</m>
     </label>
     <label p="(15,f(15))" alignment="east" clear-background="yes"
 	   offset="(12,8)">
       <m>(15,f(15))</m>
     </label>
-    <label p="(42,2)" alignment="west" clear-background="yes">
+    <label p="(37,8.5)" alignment="east" clear-background="yes">
       <m>h=f(d)</m>
     </label>
-    <label p="(48,0.5)" alignment="c" tactile-offset="(0,5)">
+    <label p="(48,0.5)" alignment="ne" tactile-offset="(0,5)" clear-background="yes">
       <m>d</m>
     </label>
 

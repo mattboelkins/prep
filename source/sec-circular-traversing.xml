@@ -42,9 +42,12 @@
   		<figure xml:id="F-traversing-ferris-wheel-animation">
   			<caption>A snapshot of the motion of a cab moving around a ferris wheel.
 			Reprinted with permission from Illuminations by the National Council of Teachers of Mathematics. All rights reserved.</caption>
-  			<image width="95%" source="images/traversing-ferris-wheel-animation"><description><p>A snapshot of the motion of a cab moving around a ferris wheel.
-			Reprinted with permission from Illuminations by the National Council of Teachers of Mathematics. All rights reserved.</p>
-  			</description></image>
+  			<image width="95%" source="images/traversing-ferris-wheel-animation">
+				<description>
+					<p>A snapshot of the motion of a cab moving around a ferris wheel.
+					Reprinted with permission from Illuminations by the National Council of Teachers of Mathematics. All rights reserved.</p>
+  				</description>
+			</image>
   		</figure>
 
   		<p>
@@ -65,8 +68,14 @@
 
 		<figure xml:id="F-traversing-first-example">
 			<caption>A point traversing a circle with circumference <m>C = 24</m>.</caption>
-			<image source="images/traversing-first-example" width="45%"><description><p>A point traversing a circle with circumference <m>C = 24</m>.</p>
-			</description></image>
+			<!-- <image source="images/traversing-first-example" width="45%"> -->
+			<image width="50%">
+				<prefigure xmlns="https://prefigure.org" label="prefigure-traversing-first-example">
+					<xi:include href="prefigure/chap-circular/traversing-first-example.xml"/>
+				</prefigure>
+				<description><p>The circle of radius <m>r = \frac{12}{\pi}</m> centered at <m>(0, \frac{12}{\pi})</m>, which has circumference <m>C = 24</m>.  On the circle, <m>7</m> points are plotted that lie at the locations <m>d = 0, 3, 6, 9, 12, 15, 18</m> along the circle away from the point <m>(0,0)</m>.  In addition, from the points that correspond to <m>d = 3</m> and <m>d = 15</m>, dashed vertical lines are plotted that go from the horizontal axes up to the noted point.</p>
+				</description>
+			</image>
 		</figure>
 
 	<p>
@@ -147,8 +156,15 @@
 
 	<figure xml:id="F-traversing-first-example-graph">
 		<caption>The height, <m>h</m>, of a point traversing a circle of circumference <m>24</m> as a function of distance, <m>d</m>, traversed around the circle.</caption>
-		<image source="images/traversing-first-example-graph" width="80%"><description><p>The height, <m>h</m>, of a point traversing a circle of circumference <m>24</m> as a function of distance, <m>d</m>, traversed around the circle.</p>
-		</description></image>
+		<!-- <image source="images/traversing-first-example-graph" width="80%"> -->
+		<image width="80%">
+			<prefigure xmlns="https://prefigure.org" label="prefigure-traversing-first-example-graph">
+				<xi:include href="prefigure/chap-circular/traversing-first-example-graph.xml"/>
+			</prefigure>
+			<description>
+				<p>The data from <xref ref="T-traversing-first-example-1"/> and <xref ref="T-traversing-first-example-2"/> is plotted on the domain <m>0 \le d \le 48</m> along with the smooth curve that connects the points.  Two particular points, <m>(3,f(3))</m> and <m>(15,f(15))</m>, are labeled, and dashed vertical lines connect those two points to the horizontal axis.</p>
+			</description>
+		</image>
 	</figure>
 
 	<p>
