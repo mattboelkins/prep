@@ -1,9 +1,7 @@
 <diagram xmlns="https://prefigure.org" width="600" height="300" margins="5">
-  <coordinates bbox="[-.6,-.25,16,4]">
-    <grid-axes decorations="no"
+  <coordinates bbox="[-.6,-.59,16,4]">
+    <grid-axes decorations="no" border="no"
 	    xlabel="d" ylabel="h"
-	    hticks="(0,1,16)" vticks="(0,.5,8)" spacings="((0,1,16),(0,.5,8))"/>
-
+	    hticks="(0,1,15)" vticks="(0,.5,3.5)" spacings="((0,1,16),(0,.5,8))"/>
   </coordinates>
-
 </diagram>

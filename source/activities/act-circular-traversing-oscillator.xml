@@ -11,15 +11,14 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet label="ws-act-circular-traversing-oscillator">
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude" label="ws-act-circular-traversing-oscillator">
   <activity xml:id="act-circular-traversing-oscillator">
     <introduction>
       <p>
-			A weight is placed on a frictionless table next to a wall and attached to a spring that is fixed to the wall.  From its natural position of rest, the weight is imparted an initial velocity that sets it in motion.  The weight then oscillates back and forth,
-      		and we can measure its distance, <m>h = f(t)</m> (in inches)
-      		from the wall at any given time, <m>t</m> (in seconds).
-      		A graph of <m>f</m> and a table of select values are given below.
-		</p>
+			  A weight is placed on a frictionless table next to a wall and attached to a spring that is fixed to the wall.  From its natural position of rest, the weight is imparted an initial velocity that sets it in motion.  The weight then oscillates back and forth, and we can measure its distance, <m>h = f(t)</m> (in inches)
+      	from the wall at any given time, <m>t</m> (in seconds).
+      	A graph of <m>f</m> and a table of select values are given below.
+		  </p>
       <sidebyside widths="25% 25% 50%" valign="middle">
         <tabular halign="center">
           <row bottom="minor">
@@ -169,7 +168,15 @@
             </cell>
           </row>
         </tabular>
-        <image source="images/traversing-circular-act-oscillator"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+        <!-- <image source="images/traversing-circular-act-oscillator"> -->
+        <image>
+          <prefigure xmlns="https://prefigure.org" label="prefigure-circular-traversing-act-oscillator">
+            <xi:include href="../prefigure/chap-circular/traversing-circular-act-oscillator.xml"/>
+          </prefigure>
+          <description>
+            <p>A plot of the function <m>h = f(t)</m> that corresponds to the given data.</p>
+          </description>
+        </image>
       </sidebyside>
       <p/>
     </introduction>

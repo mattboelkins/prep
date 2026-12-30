@@ -1,25 +1,25 @@
-<diagram xmlns="https://prefigure.org" width="350" height="200" margins="5">
+<diagram xmlns="https://prefigure.org" width="350" height="200" margins="30">
   <definition>p=8</definition>
   <definition>r=p/(2*pi)</definition>
   <definition>f(x)=2+r*cos(x/p*2*pi)</definition>
 
-  <coordinates bbox="[-2,-0.5,2*p,4]">
+  <coordinates bbox="[0,0,2*p,4]">
     <axes id="axes" decorations="no"
 	  xlabel="d" ylabel="h"
 	  vticks="(2,1,2)" hticks="(p,1,p)"/>
 
-    <line p1="(0,2)" p2="(bbox[2],2)" stroke="green" tactile-dash="9 9"/>
-    <line p1="(p/2,2)" p2="(p/2,f(p/2))" stroke="green" tactile-dash="9 9"/>
-    <line p1="(p,2)" p2="(p,f(p))" stroke="green" tactile-dash="9 9"/>
+    <line p1="(0,2)" p2="(bbox[2],2)" stroke="grey" dash="3" tactile-dash="9 9"/>
+    <line p1="(p/2,2)" p2="(p/2,f(p/2))" stroke="red" dash="4" tactile-dash="9 9"/>
+    <line p1="(p,2)" p2="(p,f(p))" stroke="red" dash="4" tactile-dash="9 9"/>
 
-    <graph function="f"/>
+    <graph function="f" domain="[0,16]"/>
     <repeat parameter="k=0..8">
       <point p="(k*p/4, f(k*p/4))"/>
     </repeat>
 
     <group outline="tactile">
-      <vector v="(p,0)" tail="(0, 0.25)" thickness="2"/>
-      <vector v="(-p,0)" tail="(p, 0.25)" thickness="2"/>
+      <vector v="(p+0.1,0)" tail="(0, 0.25)" thickness="2" stroke="darkblue"/>
+      <vector v="(-p-0.05,0)" tail="(p, 0.25)" thickness="2" stroke="darkblue"/>
     </group>
 
     <label p="(p,0)" alignment="ha" offset="(0,-8)">
@@ -38,7 +38,10 @@
       <m>(p,m+a)</m>
     </label>
 
+    <label p="(1.5*p,f(1.5*p))" alignment="s" tactile-offset="(3,-6)">
+      <m>(1.5 p, m-a)</m>
+    </label>
+
   </coordinates>
 
 </diagram>
-

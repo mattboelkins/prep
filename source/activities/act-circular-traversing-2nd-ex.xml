@@ -11,6 +11,7 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
+
 <worksheet xmlns:xi="http://www.w3.org/2001/XInclude" label="ws-act-circular-traversing-2nd-ex">
   <activity xml:id="act-circular-traversing-2nd-ex">
     <introduction>
@@ -24,14 +25,14 @@
               <prefigure xmlns="https://prefigure.org" label="prefigure-circular-traversing-act-circle">
                 <xi:include href="../prefigure/chap-circular/traversing-act-circle.xml"/>
               </prefigure>
-              <description><p>Circle centered at <m>(2,2)</m> with circumference <m>8</m>.</p>
+              <description><p>Circle centered at <m>(2,2)</m> with circumference <m>8</m>.  Eight equally-spaced points are plotted around the circle, starting with <m>P_0 \approx (1.4,2)</m> and with <m>P_1</m> being the first point one-eighth of the circumference from <m>P_0</m> in the counterclockwise direction.</p>
               </description>
             </image>
             <image>
               <prefigure xmlns="https://prefigure.org" label="prefigure-circular-traversing-act-circular-grid">
                 <xi:include href="../prefigure/chap-circular/traversing-act-circular-grid.xml"/>
               </prefigure>
-              <description><p>Blank axes for plotting <m>h</m> versus <m>d</m>.</p>
+              <description><p>Blank axes for plotting <m>h</m> as a function of <m>d</m>.</p>
               </description>
             </image>
           <!-- <image source="images/traversing-act-circle"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image> -->

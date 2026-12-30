@@ -205,16 +205,30 @@
 		Every circular function has several important features that are connected to the circle that defines the function.  For the discussion that follows, we focus on circular functions that result from tracking the <m>y</m>-coordinate of a point traversing counterclockwise a circle of radius <m>a</m> centered at the point <m>(k,m)</m>.  Further, we will denote the circumference of the circle by the letter <m>p</m>.
 	</p>
 
-		<sidebyside widths="33% 66%">
+		<sidebyside widths="38% 60%">
 			<figure xml:id="F-circular-functions-properties-circle">
 				<caption>A point traversing the circle.</caption>
-				<image source="images/traversing-circular-properties-circle"><description><p>A point traversing the circle.</p>
-				</description></image>
+				<!-- <image source="images/traversing-circular-properties-circle"> -->
+				<image>
+					<prefigure xmlns="https://prefigure.org" label="prefigure-traversing-circular-functions-properties">
+						<xi:include href="prefigure/chap-circular/traversing-circular-properties-circle.xml"/>
+					</prefigure>
+					<description>
+						<p>A circle of radius <m>a</m> centered at <m>(p,k)</m>; the entire circle lies in the first quadrant.  Four points <m>P</m>, <m>Q</m>, <m>R</m>, and <m>S</m> are labeled at locations that would correspond to <m>12</m>, <m>9</m>, <m>6</m>, and <m>3</m> on an analog clock.</p>
+					</description>
+				</image>
 			</figure>
 			<figure xml:id="F-act-circular-functions-properties-graph">
 				<caption>Plotting <m>h</m> as a function of <m>d</m>.</caption>
-				<image source="images/traversing-circular-properties-graph"><description><p>Plotting <m>h</m> as a function of <m>d</m>.</p>
-				</description></image>
+				<!-- <image source="images/traversing-circular-properties-graph"> -->
+				<image>
+					<prefigure xmlns="https://prefigure.org" label="prefigure-traversing-circular-functions-graph">
+						<xi:include href="prefigure/chap-circular/traversing-circular-properties-graph.xml"/>
+					</prefigure>
+					<description>
+						<p>The graph of <m>h</m> as a function of <m>d</m> through two full passes around the circle.  Read the three paragraphs following this image to get a detailed description of the graph.</p>
+					</description>
+				</image>
 			</figure>
 		</sidebyside>
 
