@@ -3,27 +3,27 @@
   <definition>p=(0.8,0.6)</definition>
 
   <coordinates bbox="[-6*space,-6*space,6*space,6*space]">
-    <grid rx="(-6*space,space,6*space)" ry="(-6*space,space,6*space)"/>
+    <grid spacings="(-6*space,space,6*space),(-6*space,space,6*space)"/>
     <axes id="axes" decorations="no"/>
 
-    <circle center="(0,0)" r="1"/>
+    <circle center="(0,0)" radius="1" stroke="blue"/>
 
-    <polygon points="((0,0), (p[0],0), p)" closed="yes" stroke="green"
+    <polygon points="((0,0), (p[0],0), p)" closed="yes" stroke="red"
 	     tactile-dash="9 9" thickness="2"/>
 
-    <point p="p" alignment="ne">
+    <point p="p" alignment="ne" clear-background="yes">
       <m>(x,y)</m>
     </point>
 
-    <label p="smult(0.5,p)" alignment="nw">
+    <label p="(0.4,0.4)" alignment="c" offset="(-4,8)">
       <m>1</m>
     </label>
 
-    <label p="(p[0],p[1]/2)" alignment="west">
+    <label p="(p[0],p[1]/2)" alignment="west" offset="(-2,-2)">
       <m>y</m>
     </label>
 
-    <label p="(p[0]/2,0)" alignment="south">
+    <label p="(p[0]/2,0)" alignment="south" offset="(0,-3)">
       <m>x</m>
     </label>
 

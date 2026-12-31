@@ -45,16 +45,30 @@
   		and this is the equation of the unit circle:  a point <m>(x,y)</m> lies on the unit circle if and only if <m>x^2 + y^2 = 1</m>.
   	</p>
 
-	<sidebyside>
+	<sidebyside widths="50% 50%">
 		<figure xml:id="F-unit-circle-eqn">
 			<caption>Coordinates of a point on the unit circle.</caption>
-			<image source="images/unit-circle-eqn"><description><p>Coordinates of a point on the unit circle.</p>
-			</description></image>
+			<!-- <image source="images/unit-circle-eqn"> -->
+      <image>
+        <prefigure xmlns="https://prefigure.org" label="prefigure-unit-circle-eqn">
+          <xi:include href="prefigure/chap-circular/unit-circle-eqn.xml"/>
+        </prefigure>
+        <description>
+          <p>A plot of the unit circle with an arbitrary point <m>(x,y)</m> on the circle in the first quadrant.  The right triangle whose vertices are <m>(0,0)</m>, <m>(x,0)</m>, and <m>(x,y)</m> is also shown.</p>
+			  </description>
+      </image>
 		</figure>
 		<figure xml:id="F-unit-circle-24s">
 			<caption>A point traversing the unit circle.</caption>
-			<image source="images/unit-circle-24s"><description><p>A point traversing the unit circle.</p>
-			</description></image>
+			<!-- <image source="images/unit-circle-24s"> -->
+      <image>
+        <prefigure xmlns="https://prefigure.org" label="prefigure-unit-circle-24s">
+          <xi:include href="prefigure/chap-circular/unit-circle-24s.xml"/>
+        </prefigure>
+        <description>
+          <p>A plot of the unit circle with <m>7</m> equally spaced points <m>t_0, t_1, \ldots, t_6</m> along its arc in the first quadrant.  Note particularly that <m>t_0 = (1,0)</m> and <m>t_6 = (0,1)</m> and the distance along the arc between any two adjacent points <m>t_i</m> and <m>t_{i+1}</m> is <m>1/24</m> the circumference of the circle.</p>
+			  </description>
+      </image>
 		</figure>
 	</sidebyside>
 
