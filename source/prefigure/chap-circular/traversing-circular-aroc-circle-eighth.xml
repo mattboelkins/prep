@@ -7,13 +7,13 @@
     <arc center="(0,0)" radius="1" range="(0,90)"
 	 stroke="blue" thickness="2"/>
 
-    <line p1="(1,0)" p2="q" stroke="green" tactile-dash="9 9"/>
-    <line p1="(1,0)" p2="(q[0],0)" stroke="green" tactile-dash="9 9"/>
-    <line p1="(q[0],0)" p2="q" stroke="green" tactile-dash="9 9"/>
+    <line p1="(1,0)" p2="q" stroke="red" tactile-dash="9 9"/>
+    <line p1="(1,0)" p2="(q[0],0)" stroke="red" tactile-dash="9 9"/>
+    <line p1="(q[0],0)" p2="q" stroke="red" tactile-dash="9 9"/>
 
-    <line p1="(0,1)" p2="q" stroke="magenta" tactile-dash="4 4"/>
-    <line p1="(0,1)" p2="(0,q[1])" stroke="magenta" tactile-dash="4 4"/>
-    <line p1="(0,q[1])" p2="q" stroke="magenta" tactile-dash="4 4"/>
+    <line p1="(0,1)" p2="q" stroke="grey" dash="4" tactile-dash="4 4"/>
+    <line p1="(0,1)" p2="(0,q[1])" stroke="grey" dash="4" tactile-dash="4 4"/>
+    <line p1="(0,q[1])" p2="q" stroke="grey" dash="4" tactile-dash="4 4"/>
 
     <label p="(q[0],q[1]/2)" alignment="west">
       <m>h_1</m>
@@ -40,6 +40,4 @@
     </point>
 
   </coordinates>
-
 </diagram>
-

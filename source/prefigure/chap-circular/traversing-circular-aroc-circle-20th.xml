@@ -9,21 +9,21 @@
 	 stroke="blue" thickness="2"/>
 
     <group outline="tactile">
-      <line p1="(1,0)" p2="q" stroke="green" tactile-dash="9 9"/>
-      <line p1="(1,0)" p2="(q[0],0)" stroke="green" tactile-dash="9 9"/>
-      <line p1="(q[0],0)" p2="q" stroke="green" tactile-dash="9 9"/>
+      <line p1="(1,0)" p2="q" stroke="red" tactile-dash="9 9"/>
+      <line p1="(1,0)" p2="(q[0],0)" stroke="red" tactile-dash="9 9"/>
+      <line p1="(q[0],0)" p2="q" stroke="red" tactile-dash="9 9"/>
     </group>
 
     <group outline="tactile">
-      <line p1="(0,1)" p2="r" stroke="magenta" tactile-dash="4 4"/>
-      <line p1="(0,1)" p2="(0,r[1])" stroke="magenta" tactile-dash="4 4"/>
-      <line p1="(0,r[1])" p2="r" stroke="magenta" tactile-dash="4 4"/>
+      <line p1="(0,1)" p2="r" stroke="grey" dash="4" tactile-dash="4 4"/>
+      <line p1="(0,1)" p2="(0,r[1])" stroke="grey" dash="4" tactile-dash="4 4"/>
+      <line p1="(0,r[1])" p2="r" stroke="grey" dash="4" tactile-dash="4 4"/>
     </group>
 
     <label p="(q[0],q[1]/2)" alignment="west">
       <m>h_1</m>
     </label>
-    <label p="(cos(pi/20), sin(pi/20))" alignment="ne"
+    <label p="(cos(pi/20), sin(pi/20))" alignment="ne" offset="(0,-2)"
 	   tactile-offset="(9,9)">
       <m>d_1</m>
     </label>
@@ -31,7 +31,7 @@
     <label p="(0,(1+r[1])/2)" alignment="west" tactile-offset="(-12,0)">
       <m>h_2</m>
     </label>
-    <label p="(cos(9*pi/20), sin(9*pi/20))" alignment="ne" tactile-offset="(9,9)">
+    <label p="(cos(9*pi/20), sin(9*pi/20))" alignment="ne" tactile-offset="(9,9)" offset="(-4,-1)">
       <m>d_2</m>
     </label>
 

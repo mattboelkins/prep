@@ -41,11 +41,11 @@
   <exercise xml:id="ez-circular-traversing-x-coord">
     <statement>
     <p>
-      Consider the circle pictured in <xref ref="F-act-circular-traversing-circle-horiz">Figure</xref> that is centered at the point <m>(2,2)</m> and that has circumference <m>8</m>.  Suppose that we track the <m>x</m>-coordinate (that is, the horizontal location, which we will call <m>k</m>) of a point that is traversing the circle counterclockwise and that it starts at <m>P_0</m> as pictured.
+      Consider the circle pictured at left in the figure below that is centered at the point <m>(2,2)</m> and that has circumference <m>8</m>.  Suppose that we track the <m>x</m>-coordinate (that is, the horizontal location, which we will call <m>k</m>) of a point that is traversing the circle counterclockwise and that it starts at <m>P_0</m> as pictured.
     </p>
 
     <sidebyside widths="33% 66%">
-      <figure xml:id="F-act-circular-traversing-circle-horiz">
+<!--      <figure xml:id="F-act-circular-traversing-circle-horiz">
         <caption>A point traversing the circle.</caption>
         <image source="images/traversing-act-circle"><description><p>A point traversing the circle.</p>
         </description></image>
@@ -54,7 +54,29 @@
         <caption>Axes for plotting <m>k</m> as a function of <m>d</m>.</caption>
         <image source="images/traversing-act-circular-grid-horiz"><description><p>Axes for plotting <m>k</m> as a function of <m>d</m>.</p>
         </description></image>
-      </figure>
+      </figure> -->
+      <image>
+        <prefigure xmlns="https://prefigure.org" label="prefigure-circular-traversing-act-circle-horiz">
+          <xi:include href="../prefigure/chap-circular/traversing-act-circle.xml"/>
+        </prefigure>
+        <description>
+          <p>Circle centered at <m>(2,2)</m> with circumference <m>8</m>.  Eight equally-spaced points are plotted around the circle, starting with <m>P_0 \approx (1.4,2)</m> and with <m>P_1</m> being the first point one-eighth of the circumference from <m>P_0</m> in the counterclockwise direction.</p>
+        </description>
+      </image>
+      <image>
+        <prefigure xmlns="https://prefigure.org" label="prefigure-circular-traversing-ez-horiz-circular-grid">
+          <xi:include href="../prefigure/chap-circular/traversing-act-circular-grid.xml"/>
+        </prefigure>
+        <description>
+          <p>Blank axes for plotting <m>k</m> as a function of <m>d</m>.</p>
+        </description>
+      </image>
+          <!-- <image source="images/traversing-act-circle"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image> -->
+<!--         </figure>
+        <figure xml:id="F-act-circular-traversing-grid">
+          <caption>Axes for plotting <m>h</m> as a function of <m>d</m>.</caption> -->
+          <!-- <image source="images/traversing-act-circular-grid"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image> -->
+<!--         </figure> -->
     </sidebyside>
 
     <p>
@@ -121,7 +143,7 @@
         </li>
         <li>
           <p>
-            By plotting the points in <xref ref="T-act-circular-traversing-2nd-ex-horiz">Table</xref> and connecting them in an intuitive way, sketch a graph of <m>k</m> as a function of <m>d</m> on the axes provided in <xref ref="F-act-circular-traversing-grid-horiz">Figure</xref> over the interval <m>0 \le d \le 16</m>.  Clearly label the scale of your axes and the coordinates of several important points on the curve.
+            By plotting the points in <xref ref="T-act-circular-traversing-2nd-ex-horiz">Table</xref> and connecting them in an intuitive way, sketch a graph of <m>k</m> as a function of <m>d</m> on the axes provided above over the interval <m>0 \le d \le 16</m>.  Clearly label the scale of your axes and the coordinates of several important points on the curve.
           </p>
         </li>
         <li>
@@ -205,13 +227,29 @@
       <sidebyside>
         <figure xml:id="F-circular-traversing-fxn-1">
           <caption>A plot of the circular function <m>f</m>.</caption>
-          <image source="images/traversing-ez-fxn-1"><description><p>A plot of the circular function <m>f</m>.</p>
-          </description></image>
+          <!-- <image source="images/traversing-ez-fxn-1"> -->
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-circular-traversing-ez-fxn-1">
+              <xi:include href="../prefigure/chap-circular/traversing-ez-fxn-1.xml"/>
+            </prefigure>
+            <description>
+              <p>A plot of the circular function <m>f</m> that passes through the points <m>(0,7)</m>, <m>(1,3)</m>, <m>(2,7)</m>, <m>(3,11)</m>, and <m>(4,7)</m>.
+              </p>
+            </description>
+          </image>
         </figure>
         <figure xml:id="F-circular-traversing-fxn-2">
           <caption>A plot of the circular function <m>g</m>.</caption>
-          <image source="images/traversing-ez-fxn-2"><description><p>A plot of the circular function <m>g</m>.</p>
-          </description></image>
+          <!-- <image source="images/traversing-ez-fxn-2"> -->
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-circular-traversing-ez-fxn-2">
+              <xi:include href="../prefigure/chap-circular/traversing-ez-fxn-2.xml"/>
+            </prefigure>
+            <description>
+              <p>A plot of the circular function <m>g</m> that passes through the points <m>(0,12)</m>, <m>(1,6.5)</m>, <m>(2,1)</m>, <m>(3,6.5)</m>, and <m>(4,12)</m>.
+              </p>
+            </description>
+          </image>
         </figure>
       </sidebyside>
 

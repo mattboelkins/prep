@@ -3,13 +3,15 @@
   <definition>f(x)=7-4*sin(p*x)</definition>
 
   <coordinates bbox="[-1.5,-1.5,14,14]">
-    <clip lower-left="(0,0)" dimensions="(20,20)">
-      <grid rx="(0,2,14)" ry="(0,2,14)"/>
-    </clip>
+    
+    <!-- <clip lower-left="(0,0)" dimensions="(20,20)">
+    </clip> -->
+
+    <grid spacings="(0,2,14),(0,2,14)" border="no"/>
 
     <axes id="axes" decorations="no"
 	  xlabel="t" ylabel="h"
-	  hticks="(0,2,14)" vlabels="(2,2,14)"/>
+	  hticks="(0,2,12)" vlabels="(2,2,12)"/>
 
     <graph function="f" domain="(0,14)"/>
 

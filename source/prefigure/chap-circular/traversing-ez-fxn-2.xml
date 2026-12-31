@@ -3,17 +3,18 @@
   <definition>f(x)=6.5+5.5*cos(p*x)</definition>
 
   <coordinates bbox="[-1.5,-1.5,14,14]">
-    <clip lower-left="(0,0)" dimensions="(20,20)">
-      <grid rx="(0,2,14)" ry="(0,2,14)"/>
-    </clip>
+    <!-- <clip lower-left="(0,0)" dimensions="(20,20)">
+    </clip> -->
+
+    <grid spacings="(0,2,14),(0,2,14)" border="no"/>
 
     <axes id="axes" decorations="no"
 	  xlabel="t" ylabel="h"
-	  hticks="(0,2,14)" vlabels="(2,2,14)"/>
+	  hticks="(0,2,12)" vlabels="(2,2,12)"/>
 
     <graph function="f" domain="(0,14)"/>
 
-    <label p="(8,f(8))" alignment="ne" offset="(9,9)"
+    <label p="(8,f(8))" alignment="ne" offset="(15,-4)"
 	   clear-background="yes">
       <m>h=g(t)</m>
     </label>

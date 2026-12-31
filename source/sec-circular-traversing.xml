@@ -300,13 +300,27 @@
   	<sidebyside width="50%">
   		<figure xml:id="F-circular-traversing-aroc-eighth">
   			<caption>Comparing the average rate of change over <m>1/8</m> the circumference.</caption>
-  			<image source="images/traversing-circular-aroc-circle-eighth"><description><p>Comparing the average rate of change over <m>1/8</m> the circumference.</p>
-  			</description></image>
+  			<!-- <image source="images/traversing-circular-aroc-circle-eighth"> -->
+			<image>
+				<prefigure xmlns="https://prefigure.org" label="prefigure-traversing-circular-aroc-circle-eighth">
+					<xi:include href="prefigure/chap-circular/traversing-circular-aroc-circle-eighth.xml"/>
+				</prefigure>
+				<description>
+					<p>This image is described in detail in the text surrounding the figure.  The image shows how the change in height is different for the same change in distance traveled along the circle for two different portions of the circle and accomplishes this by plotting two right triangles whose vertical legs are the change in <m>h</m> that correspond to the fixed distance travel (in this case <m>1/8</m> of the circumference).</p>
+  				</description>
+			</image>
   		</figure>
   		<figure xml:id="F-circular-traversing-aroc-20th">
   			<caption>Comparing the average rate of change over <m>1/20</m> the circumference.</caption>
-  			<image source="images/traversing-circular-aroc-circle-20th"><description><p>Comparing the average rate of change over <m>1/20</m> the circumference.</p>
-  			</description></image>
+  			<!-- <image source="images/traversing-circular-aroc-circle-20th"> -->
+			<image>
+				<prefigure xmlns="https://prefigure.org" label="prefigure-traversing-circular-aroc-circle-20th">
+					<xi:include href="prefigure/chap-circular/traversing-circular-aroc-circle-20th.xml"/>
+				</prefigure>
+				<description>
+					<p>This image is described in detail in the text surrounding the figure.  The image shows how the change in height can be even more different for the same change in distance traveled along the circle when the distance traveled is small, doing so for two different portions of the circle by plotting two right triangles whose vertical legs are the change in <m>h</m> that correspond to the fixed distance travel (in this case <m>1/20</m> of the circumference).</p>
+  				</description>
+			</image>
   		</figure>
   	</sidebyside>
 
