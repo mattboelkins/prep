@@ -1,36 +1,40 @@
-<diagram xmlns="https://prefigure.org" width="200" height="200" margins="5">
+<diagram xmlns="https://prefigure.org" width="200" height="200" margins="10">
   <definition>space=0.2</definition>
+  <definition>a=0.1</definition>
+  <definition>b=0.4</definition>
+  <definition>c=0.2</definition>
   <definition>p=(cos(pi/3), sin(pi/3))</definition>
 
   <coordinates bbox="[-space,-space,6*space,6*space]">
-    <grid rx="(-6*space,space,6*space)" ry="(-6*space,space,6*space)"/>
+    <!-- <grid rx="(-6*space,space,6*space)" ry="(-6*space,space,6*space)"/> -->
     <axes id="axes" decorations="no"/>
 
-    <circle center="(0,0)" r="1" cliptobbox="yes"/>
+    <circle center="(0,0)" radius="1" cliptobbox="yes" stroke="blue"/>
 
-    <polygon points="((0,0), (p[0],0), p)" closed="yes" stroke="green"
+    <polygon points="((0,0), (p[0],0), p)" closed="yes" stroke="red" dash="4"
 	     tactile-dash="9 9" thickness="2"/>
 
     <point p="p" alignment="ne">
-      <m>(x,y)</m>
     </point>
 
-    <label p="smult(0.5,p)" alignment="nw" clear-background="no">
+    <polygon points="((cos(pi/3)+0.05, sin(pi/3)+0.05), (cos(pi/3)+0.4, sin(pi/3)+0.05), (cos(pi/3)+0.4, sin(pi/3)+0.25), (cos(pi/3)+0.05, sin(pi/3)+0.25))" closed="yes" stroke="grey" tactile-dash="9 9" thickness="0.5"/>
+
+    <label p="(0.5*cos(pi/3), 0.5*sin(pi/3))" alignment="nw" clear-background="no">
       <m>1</m>
     </label>
 
-    <label p="(p[0],p[1]/2)" alignment="west" clear-background="no"
-	   offset="(-9,0)">
+    <label p="(p[0],p[1]/2)" alignment="e" clear-background="no"
+	   offset="(3,-3)">
       <m>y</m>
     </label>
 
     <label p="(p[0]/2,0)" alignment="south" clear-background="no"
-	   offset="(0,-9)">
+	   offset="(0,-3)">
       <m>x</m>
     </label>
 
-    <label p="smult(0.07, (cos(pi/6), sin(pi/6)))" alignment="east"
-	   offset="(9,9)"
+    <label p="(0.07*cos(pi/6), 0.07*sin(pi/6))" alignment="east"
+	   offset="(3,10)"
 	   clear-background="no">
       <m>\pi/3</m>
     </label>

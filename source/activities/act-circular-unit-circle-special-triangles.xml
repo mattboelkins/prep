@@ -11,7 +11,7 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet label="ws-act-circular-unit-circle-special-triangles">
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude" label="ws-act-circular-unit-circle-special-triangles">
   <activity xml:id="act-circular-unit-circle-special-triangles">
     <introduction>
       <p>
@@ -20,14 +20,30 @@
     		<m>30^\circ</m>-<m>60^\circ</m>-<m>90^\circ</m> triangles.
 		</p>
       <sidebyside width="50%">
-<!--        <figure xml:id="F-unit-circle-45-45-90">
+<!--      <figure xml:id="F-unit-circle-45-45-90">
           <caption>A right triangle with two <m>45^\circ</m> angles.</caption> -->
-          <image source="images/unit-circle-45-45-90"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
-<!--        </figure>
-        <figure xml:id="F-unit-circle-30-60-90">
+          <!-- <image source="images/unit-circle-45-45-90"> -->
+          <image>
+            <prefigure xmlns="https://prefigure.org" label="prefigure-unit-circle-45-45-90">
+              <xi:include href="../prefigure/chap-circular/unit-circle-45-45-90.xml"/>
+            </prefigure>
+            <description>
+              <p>A right triangle with two <m>45^\circ</m> angles, legs of lengths <m>x</m> and <m>y</m>, and a hypotenuse of length <m>1</m>.</p>
+            </description>
+          </image>
+<!--      </figure>
+          <figure xml:id="F-unit-circle-30-60-90">
           <caption>A right triangle with a <m>30^\circ</m> angle.</caption> -->
-          <image source="images/unit-circle-30-60-90"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
-<!--        </figure> -->
+          <!--<image source="images/unit-circle-30-60-90">-->
+          <image>  
+            <prefigure xmlns="https://prefigure.org" label="prefigure-unit-circle-30-60-90">
+              <xi:include href="../prefigure/chap-circular/unit-circle-30-60-90.xml"/>
+            </prefigure>
+            <description>
+              <p>A right triangle with a <m>30^\circ</m> angle, legs of lengths <m>x</m> and <m>y</m>, and a hypotenuse of length <m>1</m>.</p>
+            </description>
+          </image>
+<!--      </figure> -->
       </sidebyside>
       <p/>
     </introduction>
@@ -85,19 +101,43 @@
         <sidebyside width="33%">
 <!--          <figure xml:id="F-unit-circle-pi-6">
             <caption>An angle measuring <m>\frac{\pi}{6}</m> radians.</caption> -->
-            <image source="images/unit-circle-pi-6"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+            <!--<image source="images/unit-circle-pi-6">-->
+            <image>
+              <prefigure xmlns="https://prefigure.org" label="prefigure-unit-circle-pi-6">
+                <xi:include href="../prefigure/chap-circular/unit-circle-pi-6.xml"/>
+              </prefigure>
+              <description>
+                <p>The right triangle in standard position in the first quadrant for an angle measuring <m>\frac{\pi}{6}</m> radians.  The corresponding right triangle is labeled with horizontal leg having length <m>x</m>, vertical leg having length <m>y</m>, and hypotenuse with length <m>1</m>. </p>
+              </description>
+            </image>
 <!--          </figure>
           <figure xml:id="F-unit-circle-pi-4">
             <caption>An angle measuring <m>\frac{\pi}{4}</m> radians.</caption> -->
-            <image source="images/unit-circle-pi-4"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+            <!-- <image source="images/unit-circle-pi-4"> -->
+            <image>
+              <prefigure xmlns="https://prefigure.org" label="prefigure-unit-circle-pi-4">
+                <xi:include href="../prefigure/chap-circular/unit-circle-pi-4.xml"/>
+              </prefigure>
+              <description>
+                <p>The right triangle in standard position in the first quadrant for an angle measuring <m>\frac{\pi}{4}</m> radians.  The corresponding right triangle is labeled with horizontal leg having length <m>x</m>, vertical leg having length <m>y</m>, and hypotenuse with length <m>1</m>. </p>
+              </description>
+            </image>
 <!--          </figure>
           <figure xml:id="F-unit-circle-pi-3">
             <caption>An angle measuring <m>\frac{\pi}{3}</m> radians.</caption> -->
-            <image source="images/unit-circle-pi-3"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+            <!-- <image source="images/unit-circle-pi-3"> -->
+            <image>
+              <prefigure xmlns="https://prefigure.org" label="prefigure-unit-circle-pi-3">
+                <xi:include href="../prefigure/chap-circular/unit-circle-pi-3.xml"/>
+              </prefigure>
+              <description>
+                <p>The right triangle in standard position in the first quadrant for an angle measuring <m>\frac{\pi}{3}</m> radians.  The corresponding right triangle is labeled with horizontal leg having length <m>x</m>, vertical leg having length <m>y</m>, and hypotenuse with length <m>1</m>. </p>
+              </description>
+            </image>
 <!--          </figure> -->
         </sidebyside>
         <p>
-						Use your work in (a), (b), and (c) to label the noted point in each of the three respective figures with its exact coordinates.
+						Use your work in (a), (b), and (c) to fill in the box in each of the three respective figures with the noted point's exact coordinates.
 					</p>
       </statement>
       <hint/>

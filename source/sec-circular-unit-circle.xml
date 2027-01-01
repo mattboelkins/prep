@@ -138,8 +138,15 @@
 
     <figure xml:id="F-unit-circle-big-labeled">
       <caption>The unit circle with <m>16</m> special points whose location we can determine exactly.</caption>
-      <image source="images/unit-circle-16-coords" width="60%"><description><p>The unit circle with <m>16</m> special points whose location we can determine exactly.</p>
-      </description></image>
+      <!-- <image source="images/unit-circle-16-coords" width="60%"> -->
+      <image width="66%">
+        <prefigure xmlns="https://prefigure.org" label="prefigure-unit-circle-16-coords">
+          <xi:include href="prefigure/chap-circular/unit-circle-16-coords.xml"/>
+        </prefigure>
+        <description>
+          <p>A plot of the unit circle with <m>16</m> special points whose location we can determine exactly.  In the first quadrant, the three points are labeled with their coordinates and the value of <m>t</m> that corresponds to the angle.  For example, <m>\left(\frac{\sqrt{3}}2, \frac12\right)_{t=\frac{\pi}6}</m>.</p>
+        </description>
+      </image>
     </figure>
 
     <p>
