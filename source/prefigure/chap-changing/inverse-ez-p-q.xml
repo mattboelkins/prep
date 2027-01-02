@@ -4,9 +4,9 @@
 	  hlabels="(-2,2,2)" vlabels="(-2,2,2)" border="no"/>
 
     <polygon points="((-4,4),(-3,1),(2,-1),(4,-5))"
-	     cliptobbox="true" thickness="2" stroke="blue"/>
+	     cliptobbox="yes" thickness="2" stroke="blue"/>
     <polygon points="((-4,-4),(-2,4),(4,1))"
-	     cliptobbox="true" thickness="2" stroke="red"
+	     cliptobbox="yes" thickness="2" stroke="red"
 	     tactile-dash="18 18"/>
 
     <label p="(2.3,-2)" alignment="sw"
@@ -21,4 +21,3 @@
   </coordinates>
 
 </diagram>
-

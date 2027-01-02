@@ -1,44 +1,36 @@
-<diagram xmlns="https://prefigure.org" width="250" height="250" margins="5">
+<diagram xmlns="https://prefigure.org" width="250" height="250" margins="30">
   <coordinates bbox="[-1.2,-1.2,1.2,1.2]">
     <axes id="axes" decorations="no"/>
 
     <definition>p=(cos(1), sin(1))</definition>
 
     <group outline="tactile">
-      <arc center="(0,0)" radius="20" range="(0,180/pi)"
-	   stroke="black" thickness="2"
-	   pixel-dims="yes"/>
+      <arc center="(0,0)" radius="20" range="(0,180/pi)" stroke="black" thickness="2" pixel-dims="yes"/>
 
-      <line p1="(0,0)" p2="p" stroke="green" tactile-dash="9 9"/>
+      <line p1="(0,0)" p2="p" stroke="red" dash="4" tactile-dash="9 9"/>
     </group>
-    <circle center="(0,0)" r="1" />
+    <circle center="(0,0)" radius="1" stroke="blue"/>
 
-    <point p="p" alignment="ne">
+    <point p="p" alignment="e" offset="(1,5)"> 
       <m>(a,b)</m>
     </point>
 
     <point p="(1,0)"/>
 
-    <label p="smult(0.2, (cos(1/2), sin(1/2)))" alignment="ne"
-	   offset="(5,-2)">
+    <label p="(0.2*cos(1/2), 0.2*sin(1/2))" alignment="ne" offset="(3,-3)">
       <m>t</m>
     </label>
 
-    <label p="smult(0.5, p)" alignment="nw">
+    <label p="0.5*p" alignment="nw" offset="(3,6)">
       <m>1</m>
     </label>
 
-    <label p="(cos(2),sin(2))" alignment="nw">
+    <label p="(1.4*cos(1),1.4*sin(1))" alignment="c" offset="(-15,1)">
       <m>\cos(t)=a</m>
     </label>
-
-
-
-
 
   </coordinates>
 
 
 
 </diagram>
-

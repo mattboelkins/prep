@@ -41,8 +41,15 @@
 
 	<figure xml:id="F-circular-sine-all-16">
 		<caption>The unit circle with <m>16</m> labeled special points.</caption>
-		<image source="images/unit-circle-16-all-labeled" width="80%"><description><p>The unit circle with <m>16</m> labeled special points.</p>
-		</description></image>
+		<!-- <image source="images/unit-circle-16-all-labeled" width="80%"> -->
+		<image width="80%">
+			<prefigure xmlns="https://prefigure.org" label="prefigure-unit-circle-16-all-labeled">
+				<xi:include href="prefigure/chap-circular/unit-circle-16-all-labeled.xml"/>
+			</prefigure>
+			<description>
+				<p>The unit circle is plotted along with <m>16</m> special points.  Each point is labeled with its exact coordinates along with the <m>t</m>-value that corresponds to the angle that generates the point.</p>
+			</description>
+		</image>
 	</figure>
 
 	<p>
@@ -62,7 +69,7 @@
 
 	<sidebyside widths="48% 48%" valign="middle" margins="0%">
 	    <p>
-                <definition xml:id="def-sine">
+            <definition xml:id="def-sine">
 				<idx><h>sine function</h></idx>
 				<statement>
 					<p>
@@ -72,12 +79,19 @@
 						</md>.
 					</p>
 				</statement>
-		</definition>
-            </p>
+			</definition>
+        </p>
 		<figure xml:id="F-def-sine">
 			<caption>The definition of the sine of an angle <m>t</m>.</caption>
-			<image source="images/sine-defn"><description><p>The definition of the sine of an angle <m>t</m>.</p>
-			</description></image>
+			<!-- <image source="images/sine-defn"> -->
+			<image>
+				<prefigure xmlns="https://prefigure.org" label="prefigure-circular-sine-defn">
+					<xi:include href="prefigure/chap-circular/sine-defn.xml"/>
+				</prefigure>
+				<description>
+					<p>A plot of the unit circle along with an angle whose radian measure is <m>t</m>.  The point the angle generates on the circle is labeled <m>(a,b)</m>, and the fact that <m>\sin(t) = b</m> is also labeled on the graph.</p>
+				</description>
+			</image>
 		</figure>
 
 	</sidebyside>
@@ -154,8 +168,15 @@
 
   	<figure xml:id="F-circular-sine-graph">
   		<caption>Plot of the sine function on the interval <m>[-\frac{\pi}{4}, \frac{7\pi}{4}]</m>.</caption>
-  		<image source="images/sine-definition-graph"><description><p>Plot of the sine function on the interval <m>[-\frac{\pi}{4}, \frac{7\pi}{4}]</m>.</p>
-  		</description></image>
+  		<!-- <image source="images/sine-definition-graph"> -->
+		<image>
+			<prefigure xmlns="https://prefigure.org" label="prefigure-circular-sine-definition-graph">
+				<xi:include href="prefigure/chap-circular/sine-definition-graph.xml"/>
+			</prefigure>
+			<description>
+				<p>A plot of the sine function on the interval <m>[-\frac{\pi}{4}, \frac{7\pi}{4}]</m>.  The <m>16</m> points that correspond to the special points on the unit circle are plotted, plus the point <m>(2\pi,0)</m>.  On the horizontal axis, the tick-marks are labeled with multiples of <m>\frac{\pi}{4}</m>.  On the curve itself, two points are labeled: <m>\left(\frac{5\pi}6,\frac12\right)</m> and <m>\left(\frac{5\pi}3,-\frac{\sqrt{3}}2\right)</m>.</p>
+  			</description>
+		</image>
   	</figure>
 
   </subsection>
@@ -168,23 +189,30 @@
 
 	<sidebyside widths="48% 48%" margins="0%" valign="middle">
             <p>
-            <definition xml:id="def-cosine">
-				<idx><h>cosine function</h></idx>
-				<statement>
-					<p>
-						Given a central angle in the unit circle that measures <m>t</m> radians and that intersects the circle at both <m>(1,0)</m> and <m>(a,b)</m>, as shown in <xref ref="F-def-cosine">Figure</xref>, we define the <term>cosine of <m>t</m></term>, denoted <m>\cos(t)</m>, by the rule
-						<md>
-							\cos(t) = a
-						</md>.
-					</p>
-				</statement>
-			</definition>
+				<definition xml:id="def-cosine">
+					<idx><h>cosine function</h></idx>
+					<statement>
+						<p>
+							Given a central angle in the unit circle that measures <m>t</m> radians and that intersects the circle at both <m>(1,0)</m> and <m>(a,b)</m>, as shown in <xref ref="F-def-cosine">Figure</xref>, we define the <term>cosine of <m>t</m></term>, denoted <m>\cos(t)</m>, by the rule
+							<md>
+								\cos(t) = a
+							</md>.
+						</p>
+					</statement>
+				</definition>
             </p>
-		<figure xml:id="F-def-cosine">
-			<caption>The definition of the cosine of an angle <m>t</m>.</caption>
-			<image source="images/sine-defn-cosine"><description><p>The definition of the cosine of an angle <m>t</m>.</p>
-			</description></image>
-		</figure>
+			<figure xml:id="F-def-cosine">
+				<caption>The definition of the cosine of an angle <m>t</m>.</caption>
+				<!-- <image source="images/sine-defn-cosine"> -->
+				<image>
+					<prefigure xmlns="https://prefigure.org" label="prefigure-circular-sine-defn-cosine">
+						<xi:include href="prefigure/chap-circular/sine-defn-cosine.xml"/>
+					</prefigure>
+					<description>
+						<p>A plot of the unit circle along with an angle whose radian measure is <m>t</m>.  The point the angle generates on the circle is labeled <m>(a,b)</m>, and the fact that <m>\cos(t) = a</m> is also labeled on the graph.</p>
+					</description>
+				</image>	
+			</figure>
 
 	</sidebyside>
 
@@ -251,8 +279,15 @@
 
 	<figure xml:id="F-sine-cosine-both">
 		<caption>Graphs of the sine and cosine functions.</caption>
-		<image source="images/sine-and-cosine-graphs" width="80%"><description><p>Graphs of the sine and cosine functions.</p>
-		</description></image>
+		<!-- <image source="images/sine-and-cosine-graphs" width="80%"> -->
+		<image width="80%">
+			<prefigure xmlns="https://prefigure.org" label="prefigure-circular-sine-and-cosine-graphs">
+				<xi:include href="prefigure/chap-circular/sine-and-cosine-graphs.xml"/>
+			</prefigure>
+			<description>
+				<p>Graphs of the sine and cosine functions on the same axes.  The cosine function is shown in red (dashed) and the sine function in blue (solid).</p>
+			</description>
+		</image>
 	</figure>
 
 	<p>

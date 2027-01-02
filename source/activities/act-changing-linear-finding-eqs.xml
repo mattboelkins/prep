@@ -36,8 +36,8 @@
     <task workspace="6cm" xml:id="act-changing-linear-finding-eqs-task-1">
       <statement>
         <p>
-	            The line passing through the points <m>(-2,5)</m> and <m>(3,-1)</m>.
-	          </p>
+	        The line passing through the points <m>(-2,5)</m> and <m>(3,-1)</m>.
+	      </p>
       </statement>
       <hint/>
       <answer><p><m>y + 1 = -\frac{6}{5}(x-3)</m></p></answer>

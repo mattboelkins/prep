@@ -15,9 +15,8 @@
   <activity xml:id="act-circular-sine-cosine">
     <introduction>
       <p>
-			Let <m>k = g(t)</m> be the function that tracks the <m>x</m>-coordinate of a point traversing the unit circle counterclockwise from <m>(1,0)</m>.  That is, <m>g(t) = \cos(t)</m>.  Use the information we know about the unit circle that is summarized in Figure 2.3.1 (with 16 labeled special points) to respond to the following questions.
-		</p>
-      <p/>
+        Let <m>k = g(t)</m> be the function that tracks the <m>x</m>-coordinate of a point traversing the unit circle counterclockwise from <m>(1,0)</m>.  That is, <m>g(t) = \cos(t)</m>.  Use the information we know about the unit circle that is summarized in Figure 2.3.1 (with 16 labeled special points) to respond to the following questions.
+      </p>
     </introduction>
     <task workspace="4cm" xml:id="act-circular-sine-cosine-task-0">
       <statement>
@@ -262,7 +261,8 @@
               <prefigure xmlns="https://prefigure.org" label="prefigure-circular-sine-cosine-act-axes">
                 <xi:include href="../prefigure/chap-circular/sine-cosine-definition-axes.xml"/>
               </prefigure>
-              <description><p>Blank axes for graphing <m>\cos(t)</m></p>
+              <description>
+                <p>Blank axes for graphing <m>\cos(t)</m>. On the horizontal axis, the tick-marks are labeled with multiples of <m>\frac{\pi}{4}</m>.</p>
               </description>
             </image>
           <!-- <image source="images/sine-cosine-definition-axes"><description><p>Blank axes for graphing <m>\cos(t)</m></p></description></image> -->

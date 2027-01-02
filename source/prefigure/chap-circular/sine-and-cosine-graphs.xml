@@ -5,9 +5,9 @@
   <definition>p=[0,4/3,2,8/3,4,16/3,6,20/3]</definition>
 
   <coordinates bbox="[-2,-1.25,18,1.25]">
-    <grid rx="(-2,1,18)" ry="(-1.25,0.25,1.25)"/>
+    <grid spacings="(-2,1,18),(-1.25,0.25,1.25)" border="no"/>
     <axes id="axes" decorations="no" xlabel="t" ylabel="y"
-	  hticks="(0,2,18)" vticks="(-1,0.25,1)"
+	  hticks="(0,2,16)" vticks="(-1,0.25,1)"
 	  vlabels="(-1,1,1)"/>
     <label p="(2,0)" alignment="ha" offset="(0,-8)" clear-background="yes">
       <m>\frac{\pi}4</m>
@@ -50,18 +50,13 @@
     </label>
 
     <group outline="tactile">
-      <vector v="(4,0)" tail="(8/3,1/2)" thickness="3"/>
+      <vector v="(4,0)" tail="(8/3,1/2)" thickness="3" stroke="darkgrey"/>
 
       <graph function="f"/>
-      <graph function="g" stroke="green" tactile-dash="9 9"/>
+      <graph function="g" stroke="red" dash="4" tactile-dash="9 9"/>
     </group>
 
-
-
-
   </coordinates>
-
-
 
 </diagram>
 

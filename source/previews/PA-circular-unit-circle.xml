@@ -22,7 +22,15 @@
       </p>
 <!--      <figure xml:id="PA-circular-unit-circle">
         <caption>The unit circle with <m>24</m> equally-spaced points.</caption> -->
-        <image source="images/unit-circle-24-PA"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+        <!-- <image source="images/unit-circle-24-PA"> -->
+        <image>
+          <prefigure xmlns="https://prefigure.org" label="prefigure-circular-unit-circle-24-PA">
+            <xi:include href="../prefigure/chap-circular/unit-circle-24-PA.xml"/>
+          </prefigure>
+          <description>
+            <p>A plot of the unit circle with <m>24</m> equally-spaced points.  The first two, which correspond to <m>t = \frac{\pi}{12}</m> and <m>t = \frac{\pi}{6}</m> are labeled. </p>
+          </description>
+        </image>
 <!--      </figure> -->
       <p/>
     </introduction>
@@ -57,14 +65,26 @@
         <p>
           One way to measure angles is connected to the arc length along a circle.   For an angle whose vertex is at <m>(0,0)</m> in the unit circle, we say the angle's measure is <term><m>1</m> radian</term><idx><h>radian</h></idx> provided that the angle intercepts an arc of the circle that is <m>1</m> unit in length, as pictured in the following figure.  Note particularly that an angle measuring <m>1</m> radian intercepts an arc of the same length as the circle's radius.
         </p>
-        <sidebyside widths="48%" margins="0%">
-<!--          <figure xml:id="F-PA-unit-circle-defining-radian">
+
+<!--          
             <caption>
 									An angle <m>\theta</m> of measure <m>1</m> radian.
 								</caption> -->
-            <image source="images/unit-circle-radian"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
-<!--           </figure> -->
-        </sidebyside>
+            <!-- <image source="images/unit-circle-radian"> -->
+            <figure xml:id="F-PA-unit-circle-defining-radian">
+              <caption>
+								An angle <m>\theta</m> of measure <m>1</m> radian.
+							</caption>
+              <image width="50%">
+                <prefigure xmlns="https://prefigure.org" label="prefigure-circular-unit-circle-radian">
+                  <xi:include href="../prefigure/chap-circular/unit-circle-radian.xml"/>
+                </prefigure>
+                <description>
+                  <p>A plot of the unit circle along with an angle whose radian measure is <m>1</m>. The sides of the angle each have length <m>1</m>, and the intercepted arc of the circle also has length <m>1</m>.</p>
+                </description>
+              </image>
+            </figure>
+
         <p>
 						Suppose that <m>\alpha</m> and <m>\beta</m> are angles with respective radian measures <m>\alpha = \frac{\pi}{3}</m> and <m>\beta = \frac{3\pi}{4}</m>.  Assuming that we view <m>\alpha</m> and <m>\beta</m> as having their vertex at <m>(0,0)</m> and one side along the positive <m>x</m>-axis, sketch the angles <m>\alpha</m> and <m>\beta</m> on the unit circle in part (a).
 					</p>

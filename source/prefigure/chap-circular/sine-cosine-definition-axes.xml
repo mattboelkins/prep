@@ -1,12 +1,12 @@
-<diagram xmlns="https://prefigure.org" dimensions="(450,250)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(450,250)" margins="10">
   <definition>k=pi/8</definition>
   <definition>f(x)=sin(k*x)</definition>
   <definition>p=[0,4/3,2,8/3,4,16/3,6,20/3]</definition>
 
   <coordinates bbox="[-2,-1.25,18,1.25]">
     <grid-axes decorations="no" xlabel="t" ylabel="k"
-	  hticks="(0,2,18)" vticks="(-1,0.25,1)"
-	  vlabels="(-1,1,1)" spacings="((-2,1,18),(-1.25,0.25,1.25))"/>
+	  hticks="(0,2,16)" vticks="(-1,0.25,1)"
+	  vlabels="(-1,1,1)" spacings="((-2,1,18),(-1.25,0.25,1.25))" border="no"/>
 
 
     <label p="(2,0)" alignment="ha" offset="(0,-8)" clear-background="yes">
@@ -41,7 +41,7 @@
       <m>2\pi</m>
     </label>
 
-    <label p="(8,1.15)" clear-background="yes">
+    <label p="(8,1.15)" offset="(0,2)" clear-background="yes">
       <m>g(t)=\cos(t)</m>
     </label>
 

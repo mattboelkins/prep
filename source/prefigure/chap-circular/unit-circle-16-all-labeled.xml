@@ -1,16 +1,16 @@
-<diagram xmlns="https://prefigure.org" width="450" height="450" margins="[70,5,70,5]">
+<diagram xmlns="https://prefigure.org" width="450" height="450" margins="[75,5,75,5]">
   <definition>space=0.2</definition>
   <definition>p(x)=(cos(x*pi), sin(x*pi))</definition>
 
   <coordinates bbox="[-6*space,-6*space,6*space,6*space]">
     <axes id="axes" decorations="no" xlabel="x" ylabel="y" />
 
-    <circle center="(0,0)" r="1" cliptobbox="yes"/>
+    <circle center="(0,0)" radius="1" cliptobbox="yes" stroke="blue"/>
 
-    <line p1="(0,0)" p2="(cos(pi/6), sin(pi/6))" stroke="green"
+    <line p1="(0,0)" p2="(cos(pi/6), sin(pi/6))" stroke="red" dash="4"
 	  tactile-dash="9 9" thickness="2"/>
 
-    <label p="smult(0.5, p(1/6))" alignment="nw">
+    <label p="(0.5*cos(pi/6), 0.5*sin(pi/6))" alignment="nw" offset="(5,6)">
       <m>1</m>
     </label>
 

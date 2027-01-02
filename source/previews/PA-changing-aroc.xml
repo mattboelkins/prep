@@ -11,14 +11,13 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet label="ws-PA-changing-aroc" component="static">
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude" label="ws-PA-changing-aroc" component="static">
   <exploration xml:id="PA-changing-aroc">
     <introduction>
       <p>
-      Let the height function for a ball tossed vertically be given by <m>s(t) = 64 - 16(t-1)^2</m>,
-      where <m>t</m> is measured in seconds and <m>s</m> is measured in feet above the ground.
-	</p>
-      <p/>
+        Let the height function for a ball tossed vertically be given by <m>s(t) = 64 - 16(t-1)^2</m>,
+        where <m>t</m> is measured in seconds and <m>s</m> is measured in feet above the ground.
+      </p>
     </introduction>
     <task workspace="3cm" xml:id="PA-changing-aroc-task-0">
       <statement>
@@ -69,7 +68,15 @@
           </p>
 <!--        <figure xml:id="F-changing-aroc-PA-pos">
           <caption>Axes for plotting the position function.</caption> -->
-          <image width="50%" source="images/aroc-s-t-blank-axes"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+          <!-- <image width="50%" source="images/aroc-s-t-blank-axes"> -->
+          <image width="50%">
+            <prefigure xmlns="https://prefigure.org" label="prefigure-changing-aroc-s-t-blank-axes">
+              <xi:include href="../prefigure/chap-changing/aroc-s-t-blank-axes.xml"/>
+            </prefigure>
+            <description>
+              <p>A figure with blank axes for plotting <m>s</m> as a function of <m>t</m>.</p>
+            </description>
+          </image>
 <!--        </figure> -->
       </statement>
       <!-- <hint/>

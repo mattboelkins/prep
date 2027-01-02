@@ -11,7 +11,7 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet label="ws-PA-changing-linear-3-ex" component="static">
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude" label="ws-PA-changing-linear-3-ex" component="static">
   <exploration xml:id="PA-changing-linear-3-ex">
     <introduction>
       <p/>
@@ -142,7 +142,15 @@
 					</p>
 <!--        <figure xml:id="F-PA-changing-linear-3-ex-3">
           <caption>The graph of <m>y = h(x)</m>.</caption> -->
-          <image width="35%" source="images/linear-PA-ex-3"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+          <!-- <image width="35%" source="images/linear-PA-ex-3"> -->
+          <image width="50%">
+            <prefigure xmlns="https://prefigure.org" label="prefigure-changing-linear-PA-ex-3">
+              <xi:include href="../prefigure/chap-changing/linear-PA-ex-3.xml"/>
+            </prefigure>
+            <description>
+              <p>Graph of a function <m>y = h(x)</m> that is a straight line through <m>(-2,3)</m> and <m>(4,1)</m>.</p>
+            </description>
+          </image>
 <!--        </figure> -->
         <p>
 						Determine <m>AV_{[-5,-2]}</m>, <m>AV_{[-1,1]}</m>, and <m>AV_{[0,4]}</m> for the function <m>h</m>.
